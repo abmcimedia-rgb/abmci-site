@@ -1,7 +1,7 @@
-import Image from "next/image";
 import { FUSEAU } from "@/lib/contenu/mois";
 import type { Predications } from "@/lib/youtube";
 import { Surtitre } from "@/components/ui";
+import { LecteurVideo } from "./LecteurVideo";
 
 function dateEnClair(iso: string): string {
   const date = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: FUSEAU }).format(
@@ -33,41 +33,24 @@ export function ALaUne({ predications }: { predications: Predications }) {
         <p className="max-w-[340px] leading-[1.65] text-secondaire">{accroche}</p>
       </div>
 
-      <a
-        href={aLaUne.url}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={`Regarder ${aLaUne.titre} sur YouTube`}
-        className="relative flex aspect-[16/7.4] min-h-[300px] flex-col justify-between overflow-hidden rounded-[32px] border border-or-clair/30 bg-[#0B0C12] p-[clamp(20px,3vw,40px)]"
-      >
-        <Image
-          src={aLaUne.miniature}
-          alt=""
-          fill
-          sizes="(min-width: 1288px) 1192px, calc(100vw - 48px)"
-          className="object-cover"
+      <div className="flex flex-col gap-4">
+        <LecteurVideo
+          videoId={aLaUne.videoId}
+          titre={aLaUne.titre}
+          miniature={aLaUne.miniature}
+          chaine={chaine}
+          duree={aLaUne.duree}
+          enDirect={aLaUne.enDirect}
         />
-        {/* Voile sombre : le bouton et les textes restent lisibles sur n'importe quelle miniature. */}
-        <span
-          aria-hidden="true"
-          className="absolute inset-0 bg-[linear-gradient(180deg,rgb(7_8_12/.72)_0%,rgb(7_8_12/.42)_45%,rgb(7_8_12/.86)_100%)]"
-        />
-        <span className="relative self-start rounded-full bg-[#C8102E] px-4 py-[9px] text-xs font-extrabold uppercase tracking-[.16em] text-white">
-          {aLaUne.enDirect ? "En direct" : "Rediffusion"}
-        </span>
-        <span
-          aria-hidden="true"
-          className="relative flex size-28 animate-pulsation items-center justify-center self-center rounded-full bg-[linear-gradient(135deg,#FFF3CC,#E2B657)]"
+        <a
+          href={aLaUne.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex min-h-11 items-center self-end text-sm font-bold text-or-clair underline-offset-4 hover:underline"
         >
-          <svg width="38" height="38" viewBox="0 0 24 24" className="fill-encre">
-            <path d="M8 5v14l11-7z" />
-          </svg>
-        </span>
-        <span className="relative flex flex-wrap justify-between gap-x-6 gap-y-2 text-sm font-bold">
-          <span>{chaine} · YouTube</span>
-          {aLaUne.duree && <span>Durée {aLaUne.duree}</span>}
-        </span>
-      </a>
+          Voir sur YouTube
+        </a>
+      </div>
 
       {precedentes.length > 0 && (
         <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-x-10">
