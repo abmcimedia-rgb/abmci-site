@@ -8,8 +8,11 @@ const nextConfig: NextConfig = {
     "/": ["./content/**/*"],
   },
   images: {
-    // Miniatures des vidéos YouTube.
-    remotePatterns: [{ protocol: "https", hostname: "i.ytimg.com" }],
+    // Miniatures des vidéos YouTube et images déposées dans le back office.
+    remotePatterns: [
+      { protocol: "https", hostname: "i.ytimg.com" },
+      { protocol: "https", hostname: "admin.abmci.com", pathname: "/assets/**" },
+    ],
   },
 };
 

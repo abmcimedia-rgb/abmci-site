@@ -1,6 +1,7 @@
 import { promises as fs } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
+import { appliquerReglages, devotionnelDirectus, evenementsDirectus, themeMoisDirectus } from "./directus";
 import { anneeCourante, choisirMois, jourCourant, moisCourant } from "./mois";
 import {
   AgendaSchema,
@@ -46,12 +47,16 @@ async function suffixesDisponibles(prefixe: string, motif: string): Promise<stri
   });
 }
 
-export const chargerSite = () => lire("site.json", SiteSchema);
+/** Réglages du site : `site.json`, complété par ce qui est renseigné dans le back office. */
+export const chargerSite = async () => appliquerReglages(await lire("site.json", SiteSchema));
 export const chargerPredicationsExemple = () => lire("predications-exemple.json", PredicationsExempleSchema);
 
-/** Événements à venir ou en cours, du plus proche au plus lointain. Les événements passés disparaissent seuls. */
+/**
+ * Événements à venir ou en cours, du plus proche au plus lointain. Les événements passés disparaissent seuls.
+ * Source : le back office ; `agenda.json` ne sert que s'il ne répond pas.
+ */
 export async function chargerAgenda(maintenant = new Date()) {
-  const { evenements } = await lire("agenda.json", AgendaSchema);
+  const evenements = (await evenementsDirectus()) ?? (await lire("agenda.json", AgendaSchema)).evenements;
   const aujourdhui = jourCourant(maintenant);
   return evenements.filter((e) => e.fin >= aujourdhui).sort((a, b) => a.debut.localeCompare(b.debut));
 }
@@ -67,18 +72,22 @@ export async function chargerThemeAnnee(maintenant = new Date()) {
 /** Collection de l'année du thème affiché. */
 export const chargerCollection = (annee: number) => lire(`collection-${annee}.json`, CollectionSchema);
 
-/** Thème du mois en cours, sinon le dernier mois publié. */
+/** Thème du mois en cours : la fiche publiée dans le back office, sinon le fichier du mois, sinon le dernier mois publié. */
 export async function chargerThemeMois(maintenant = new Date()) {
-  const mois = choisirMois(await suffixesDisponibles("theme-mois", "\\d{4}-\\d{2}"), moisCourant(maintenant));
+  const courant = moisCourant(maintenant);
+  const mois = choisirMois(await suffixesDisponibles("theme-mois", "\\d{4}-\\d{2}"), courant);
   if (!mois) throw new Error("Aucun fichier content/theme-mois-AAAA-MM.json.");
-  return lire(`theme-mois-${mois}.json`, ThemeMoisSchema);
+  const fichier = await lire(`theme-mois-${mois}.json`, ThemeMoisSchema);
+  return (await themeMoisDirectus(courant, mois === courant ? fichier : undefined)) ?? fichier;
 }
 
-/** Dévotionnel du mois en cours, sinon le dernier mois publié. */
+/** Dévotionnel du mois en cours : la fiche publiée dans le back office, sinon le fichier du mois, sinon le dernier mois publié. */
 export async function chargerDevotionnel(maintenant = new Date()) {
-  const mois = choisirMois(await suffixesDisponibles("devotionnel", "\\d{4}-\\d{2}"), moisCourant(maintenant));
+  const courant = moisCourant(maintenant);
+  const mois = choisirMois(await suffixesDisponibles("devotionnel", "\\d{4}-\\d{2}"), courant);
   if (!mois) throw new Error("Aucun fichier content/devotionnel-AAAA-MM.json.");
-  return lire(`devotionnel-${mois}.json`, DevotionnelSchema);
+  const fichier = await lire(`devotionnel-${mois}.json`, DevotionnelSchema);
+  return (await devotionnelDirectus(courant, mois === courant ? fichier : undefined)) ?? fichier;
 }
 
 export * from "./schemas";

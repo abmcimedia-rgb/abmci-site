@@ -1,7 +1,7 @@
 import { z } from "zod";
 
-/** Chemin d'image local (« /images/… ») : les fichiers vivent dans `public/`. */
-const image = z.string().startsWith("/", "doit commencer par « / » (fichier de public/)");
+/** Image locale (« /images/… », fichier de `public/`) ou image déposée dans le back office (« https://… »). */
+const image = z.string().regex(/^(\/|https:\/\/)/, "doit commencer par « / » (fichier de public/) ou « https:// »");
 const couleur = z.string().regex(/^#[0-9A-Fa-f]{6}$/, "doit être une couleur du type #1A2B3C");
 /** Les fichiers préparés par le script d'import contiennent « À COMPLÉTER » tant qu'un champ reste à rédiger. */
 const texte = z.string().refine((v) => !v.includes("À COMPLÉTER"), "reste à compléter");
