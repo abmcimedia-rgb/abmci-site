@@ -1,22 +1,26 @@
 import type { Metadata, Viewport } from "next";
-import { Instrument_Serif, Manrope } from "next/font/google";
+import localFont from "next/font/local";
 import { chargerSite, chargerThemeAnnee } from "@/lib/contenu";
 import { estIndexable, urlDuSite } from "@/lib/site";
 import "./globals.css";
 
-const instrumentSerif = Instrument_Serif({
-  subsets: ["latin"],
-  weight: "400",
-  style: ["normal", "italic"],
+// Polices embarquées dans le dépôt (licence OFL) : la construction ne dépend d'aucun téléchargement.
+const instrumentSerif = localFont({
+  src: [
+    { path: "./polices/instrument-serif-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "./polices/instrument-serif-latin-400-italic.woff2", weight: "400", style: "italic" },
+  ],
   variable: "--font-instrument-serif",
   display: "swap",
+  fallback: ["Georgia", "serif"],
 });
 
-const manrope = Manrope({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+const manrope = localFont({
+  src: "./polices/manrope-latin-wght-normal.woff2",
+  weight: "200 800",
   variable: "--font-manrope",
   display: "swap",
+  fallback: ["system-ui", "sans-serif"],
 });
 
 export const viewport: Viewport = { themeColor: "#07080C" };
