@@ -1,0 +1,21 @@
+node_modules
+.next
+out
+build
+.DS_Store
+*.pem
+.env
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+
+# Dossier de maquette : l'archive et les documents d'origine ne sont pas versionnés
+# (le PDF du dévotionnel contient les jours qui ne doivent pas être publiés).
+*.zip
+abmci-proposition2/sources/
+
+# Kit d'un autre projet (refonte de la librairie), déposé ici en attente.
+PROMPT_CLAUDE_CODE_LIBRAIRIE.md
+
+# Réglages locaux de l'éditeur
+.vscode/

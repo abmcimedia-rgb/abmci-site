@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+/* Jetons du thème : toute couleur, police ou animation du site est déclarée ici, une seule fois. */
+@theme {
+  --color-fond: #07080c;
+  --color-clair: #f4efe3;
+  --color-secondaire: #b8b4a6;
+  --color-or-clair: #f6d98b;
+  --color-or: #e2b657;
+  --color-or-fonce: #c9962e;
+  --color-encre: #171105;
+  --color-filet: #2a2c36;
+  --color-filet-doux: #1e2029;
+  --color-pastoral: #0d1634;
+  --color-pastoral-texte: #c5cae0;
+  --color-papier: #f4efe3;
+  --color-papier-fonce: #eae2cf;
+  --color-papier-encre: #1a1712;
+  --color-app-texte: #ddd9f7;
+
+  /* Les sept couleurs des colonnes de la sagesse. */
+  --color-colonne-1: #2148c0;
+  --color-colonne-2: #1f9a46;
+  --color-colonne-3: #23252e;
+  --color-colonne-4: #e2b657;
+  --color-colonne-5: #c22a26;
+  --color-colonne-6: #7a3bc0;
+  --color-colonne-7: #a56a32;
+
+  --font-serif: var(--font-instrument-serif), Georgia, serif;
+  --font-sans: var(--font-manrope), system-ui, sans-serif;
+
+  /* Largeur de contenu : 1240 px, marges latérales de 24 px. */
+  --container-contenu: 1240px;
+  /* Sous 900 px, le menu se replie derrière un bouton. */
+  --breakpoint-menu: 900px;
+
+  --animate-zoom-lent: zoom-lent 30s ease-in-out infinite alternate;
+  --animate-defilement: defilement 60s linear infinite;
+  --animate-flottement: flottement 7s ease-in-out infinite;
+  --animate-pulsation: pulsation 2.2s ease-out infinite;
+
+  @keyframes zoom-lent {
+    from {
+      transform: scale(1.42);
+    }
+    to {
+      transform: scale(1.58);
+    }
+  }
+  @keyframes apparition {
+    from {
+      opacity: 0;
+      transform: translateY(28px);
+    }
+  }
+  @keyframes scintillement {
+    to {
+      background-position: 200% 50%;
+    }
+  }
+  @keyframes defilement {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes flottement {
+    50% {
+      transform: translateY(-14px);
+    }
+  }
+  @keyframes pulsation {
+    0% {
+      box-shadow: 0 0 0 0 rgb(246 217 139 / 0.55);
+    }
+    100% {
+      box-shadow: 0 0 0 34px rgb(246 217 139 / 0);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-fond);
+  color: var(--color-clair);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  transition: opacity 0.2s;
+}
+a:hover {
+  opacity: 0.82;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-or-clair);
+  outline-offset: 3px;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Dégradé des boutons dorés. */
+@utility fond-or {
+  background: linear-gradient(135deg, var(--color-or-clair), var(--color-or-fonce));
+  color: var(--color-encre);
+}
+
+/* Apparition des éléments de l'ouverture, décalée par --delai. */
+@utility apparition {
+  animation: apparition 1s var(--delai, 0s) both;
+}
+
+/* Titre en dégradé doré qui scintille lentement. */
+@utility titre-dore {
+  background: linear-gradient(100deg, #c9962e 0%, #fbebb8 28%, #e2b657 50%, #fff6d6 72%, #c9962e 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation:
+    apparition 1s 0.15s both,
+    scintillement 9s linear 1.2s infinite;
+}
+
+/* Bande de la collection : barre de défilement discrète. */
+.bande::-webkit-scrollbar {
+  height: 6px;
+}
+.bande::-webkit-scrollbar-thumb {
+  background: #3a3420;
+  border-radius: 3px;
+}
+
+/* Mouvement réduit : aucune animation, chaque élément dans son état final. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

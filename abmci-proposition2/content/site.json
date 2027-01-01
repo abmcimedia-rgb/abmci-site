@@ -1,0 +1,93 @@
+{
+  "nom": "ABMCI-MONDE",
+  "nomLong": "Église Alliance Biblique Missionnaire Monde",
+  "slogan": "Une Église, plusieurs missions. Depuis 2003.",
+  "lieu": "Cathédrale ABMCI, Cité de la Grâce",
+  "adresse": "Riviera Palmeraie Saint-Viateur, près du collège La Pérouse, Abidjan",
+  "telephone": "+225 07 68 22 12 72",
+  "email": "contact@abmci.com",
+  "programme": [
+    {
+      "quand": "Tous les dimanches",
+      "nom": "Culte dominical",
+      "horaire": "8h – 11h30"
+    },
+    {
+      "quand": "Tous les mercredis",
+      "nom": "Mercredi Extraordinaire",
+      "horaire": "18h – 20h30"
+    },
+    {
+      "quand": "Lundis, mercredis et vendredis",
+      "nom": "Cri de victoire",
+      "horaire": "23h – 0h30"
+    },
+    {
+      "quand": "1er samedi du mois",
+      "nom": "Photizo",
+      "horaire": "15h – 17h30"
+    },
+    {
+      "quand": "Les 1er et 2 de chaque mois",
+      "nom": "48h de prières",
+      "horaire": "24h/24"
+    }
+  ],
+  "bandeauDefilant": [
+    "Dimanche · Culte dominical · 8h – 11h30",
+    "Mercredi Extraordinaire · 18h – 20h30",
+    "Cri de victoire · lundis, mercredis et vendredis · 23h – 0h30",
+    "Photizo · 1er samedi du mois · 15h – 17h30",
+    "48h de prières · les 1er et 2 de chaque mois",
+    "En direct sur YouTube et Facebook"
+  ],
+  "reseaux": {
+    "youtube": "https://youtube.com/c/EGLISEABMCI",
+    "facebook": "https://www.facebook.com/EgliseABMCI/",
+    "instagram": "https://instagram.com/egliseabmci"
+  },
+  "youtube": {
+    "channelId": "UCi2WIBsPCQycQK2NYwKA61Q",
+    "handle": "@EGLISEABMCI",
+    "playlistPredications": null
+  },
+  "liens": {
+    "don": "https://abmci.com/don",
+    "nouveaux": "https://abmci.com/nouveaux",
+    "vision": "https://abmci.com/qui-sommes-nous",
+    "ministeres": "https://abmci.com/nos-ministeres",
+    "librairie": "https://librairie.abmci.com",
+    "googlePlay": null
+  },
+  "motDuPasteur": {
+    "citation": "Le premier mois de l’année donne le ton à toute l’année.",
+    "texte": "Bonne et sainte année 2027, année de la Sagesse divine ! Cette année, Dieu veut faire de nous des bâtisseurs selon son cœur.",
+    "auteur": "Pasteur Alexandre Amazou",
+    "fonction": "Président des Églises ABMCI-MONDE",
+    "photo": "/images/couple.jpg",
+    "legendePhoto": "Past. Alexandre et Past. Laurette Amazou · Principal ABMCI"
+  },
+  "application": {
+    "nom": "Alliance Connect",
+    "titre": "Votre Église, partout avec vous.",
+    "texte": "Le thème du mois, la Parole du jour, les cultes en direct, le mur de prières et vos dons : sept univers réunis dans une seule application.",
+    "univers": [
+      "Vie spirituelle",
+      "Église en ligne",
+      "Communauté",
+      "Grandir",
+      "Entraide et social",
+      "Vie professionnelle",
+      "Mon Église"
+    ],
+    "mention": "Gratuite · Android 7 ou plus · bientôt sur iPhone",
+    "ecrans": [
+      "/images/app-accueil.png",
+      "/images/app-decouvrir.png"
+    ]
+  },
+  "don": {
+    "verset": "Que chacun donne comme il l’a résolu en son cœur, sans tristesse ni contrainte ; car Dieu aime celui qui donne avec joie.",
+    "reference": "2 Corinthiens 9:7"
+  }
+}

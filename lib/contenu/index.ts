@@ -1,0 +1,77 @@
+import { promises as fs } from "node:fs";
+import path from "node:path";
+import { z } from "zod";
+import { anneeCourante, choisirMois, moisCourant } from "./mois";
+import {
+  CollectionSchema,
+  DevotionnelSchema,
+  PredicationsExempleSchema,
+  SiteSchema,
+  ThemeAnneeSchema,
+  ThemeMoisSchema,
+} from "./schemas";
+
+const DOSSIER = path.join(process.cwd(), "content");
+
+/** Lit et valide un fichier de `content/`. En cas d'erreur, dit quel fichier et quel champ corriger. */
+async function lire<S extends z.ZodType>(fichier: string, schema: S): Promise<z.infer<S>> {
+  let brut: string;
+  try {
+    brut = await fs.readFile(path.join(DOSSIER, fichier), "utf8");
+  } catch {
+    throw new Error(`Contenu introuvable : content/${fichier}`);
+  }
+  let donnees: unknown;
+  try {
+    donnees = JSON.parse(brut);
+  } catch (e) {
+    throw new Error(`content/${fichier} n'est pas un JSON valide : ${(e as Error).message}`);
+  }
+  const resultat = schema.safeParse(donnees);
+  if (!resultat.success) {
+    const details = resultat.error.issues.map((i) => `  - ${i.path.join(".") || "(racine)"} : ${i.message}`).join("\n");
+    throw new Error(`content/${fichier} contient des erreurs :\n${details}`);
+  }
+  return resultat.data;
+}
+
+/** Valeurs trouvées dans les noms de fichiers « prefixe-XXXX.json » (mois « AAAA-MM » ou année « AAAA »). */
+async function suffixesDisponibles(prefixe: string, motif: string): Promise<string[]> {
+  const fichiers = await fs.readdir(DOSSIER);
+  const expression = new RegExp(`^${prefixe}-(${motif})\\.json$`);
+  return fichiers.flatMap((f) => {
+    const valeur = expression.exec(f)?.[1];
+    return valeur ? [valeur] : [];
+  });
+}
+
+export const chargerSite = () => lire("site.json", SiteSchema);
+export const chargerPredicationsExemple = () => lire("predications-exemple.json", PredicationsExempleSchema);
+
+/** Thème de l'année en cours, sinon la dernière année publiée. */
+export async function chargerThemeAnnee(maintenant = new Date()) {
+  const annees = await suffixesDisponibles("theme-annee", "\\d{4}");
+  const annee = choisirMois(annees, String(anneeCourante(maintenant)));
+  if (!annee) throw new Error("Aucun fichier content/theme-annee-AAAA.json.");
+  return lire(`theme-annee-${annee}.json`, ThemeAnneeSchema);
+}
+
+/** Collection de l'année du thème affiché. */
+export const chargerCollection = (annee: number) => lire(`collection-${annee}.json`, CollectionSchema);
+
+/** Thème du mois en cours, sinon le dernier mois publié. */
+export async function chargerThemeMois(maintenant = new Date()) {
+  const mois = choisirMois(await suffixesDisponibles("theme-mois", "\\d{4}-\\d{2}"), moisCourant(maintenant));
+  if (!mois) throw new Error("Aucun fichier content/theme-mois-AAAA-MM.json.");
+  return lire(`theme-mois-${mois}.json`, ThemeMoisSchema);
+}
+
+/** Dévotionnel du mois en cours, sinon le dernier mois publié. */
+export async function chargerDevotionnel(maintenant = new Date()) {
+  const mois = choisirMois(await suffixesDisponibles("devotionnel", "\\d{4}-\\d{2}"), moisCourant(maintenant));
+  if (!mois) throw new Error("Aucun fichier content/devotionnel-AAAA-MM.json.");
+  return lire(`devotionnel-${mois}.json`, DevotionnelSchema);
+}
+
+export * from "./schemas";
+export { abreviationMois, moisCourant } from "./mois";

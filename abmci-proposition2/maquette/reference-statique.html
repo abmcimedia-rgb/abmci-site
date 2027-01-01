@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ABMCI – Proposition 2 (référence statique)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+body{margin:0;font-family:Manrope,system-ui,sans-serif;color:#F4EFE3;background:#07080C;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}a:hover{opacity:.82}
+h1,h2,h3,p{margin:0;font-weight:400}
+button{font-family:inherit;cursor:pointer}
+html{scroll-behavior:smooth}
+.strip::-webkit-scrollbar{height:6px}.strip::-webkit-scrollbar-thumb{background:#3A3420;border-radius:3px}
+@keyframes kb{from{transform:scale(1.42)}to{transform:scale(1.58)}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+@keyframes shine{to{background-position:200% 50%}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@keyframes bob{50%{transform:translateY(-14px)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(246,217,139,.55)}100%{box-shadow:0 0 0 34px rgba(246,217,139,0)}}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation:none!important}}
+</style>
+</head>
+<body>
+
+<div style="width: 100%; overflow-x: hidden">
+
+<!-- HERO -->
+<section id="top" style="position: relative; min-height: 900px; overflow: hidden; display: flex; flex-direction: column">
+<img src="../public/images/sagesse-2027.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center bottom; transform: scale(1.42); transform-origin: 50% 100%; animation: kb 30s ease-in-out infinite alternate">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(62% 46% at 50% 58%, rgba(7,8,12,.8) 0%, rgba(7,8,12,0) 100%), linear-gradient(180deg, rgba(7,8,12,.92) 0%, rgba(7,8,12,.74) 34%, rgba(7,8,12,.8) 72%, #07080C 100%)"></div>
+<header style="position: relative; padding: 22px 24px 0">
+<div style="max-width: 1240px; margin: 0 auto; padding: 10px 12px 10px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; background: rgba(12,13,20,.62); border: 1px solid rgba(246,217,139,.28); border-radius: 999px; backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px)">
+<a href="#top" style="display: flex; align-items: center; gap: 12px">
+<img src="../public/images/logo-abmci.png" alt="Logo ABMCI" style="width: 40px; height: 40px; border-radius: 10px">
+<span style="font-weight: 800; letter-spacing: .16em; font-size: 14px">ABMCI-MONDE</span>
+</a>
+<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 14px; font-weight: 600; color: #E4DECD">
+<a href="#une" style="padding: 12px 0">À la une</a>
+<a href="#programme" style="padding: 12px 0">Programme</a>
+<a href="#colonnes" style="padding: 12px 0">Thème 2027</a>
+<a href="#mois" style="padding: 12px 0">Thème du mois</a>
+<a href="#devotionnel" style="padding: 12px 0">Dévotionnel</a>
+<a href="#app" style="padding: 12px 0">Alliance Connect</a>
+<a href="#contact" style="padding: 12px 0">Contact</a>
+</nav>
+<a href="https://abmci.com/don" style="background: linear-gradient(135deg, #F6D98B, #C9962E); color: #171105; font-weight: 800; font-size: 14px; padding: 13px 24px; border-radius: 999px">Faire un don</a>
+</div>
+</header>
+<div style="position: relative; flex: 1; max-width: 1240px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 72px 24px 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; text-align: center">
+<p style="font-size: 13px; font-weight: 800; letter-spacing: .32em; text-transform: uppercase; color: #F6D98B; animation: rise .9s both">2027 · L’année de la</p>
+<h1 style="font-family: 'Instrument Serif', serif; font-size: clamp(76px, 14.5vw, 216px); line-height: .88; letter-spacing: -.02em; background: linear-gradient(100deg, #C9962E 0%, #FBEBB8 28%, #E2B657 50%, #FFF6D6 72%, #C9962E 100%); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; padding: 0 .08em .08em; animation: rise 1s .15s both, shine 9s linear 1.2s infinite">Sagesse <span style="font-style: italic">divine</span></h1>
+<p style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: clamp(21px, 2.4vw, 30px); line-height: 1.35; max-width: 760px; color: #F4EFE3; animation: rise 1s .3s both">« C’est par la sagesse qu’une maison s’élève, et par l’intelligence qu’elle s’affermit. »</p>
+<p style="font-size: 13px; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; color: #F6D98B; animation: rise 1s .38s both">Proverbes 24:3</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; padding-top: 10px; animation: rise 1s .5s both">
+<a href="#une" style="background: #F4EFE3; color: #07080C; font-weight: 800; font-size: 15px; padding: 17px 30px; border-radius: 999px; display: inline-flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="#07080C"><path d="M7 4v16l13-8z"/></svg>Voir la dernière prédication</a>
+<a href="https://abmci.com/nouveaux" style="border: 1.5px solid rgba(244,239,227,.55); font-weight: 700; font-size: 15px; padding: 16px 30px; border-radius: 999px; background: rgba(7,8,12,.35)">Je suis nouveau</a>
+</div>
+</div>
+<div aria-hidden="true" style="position: relative; display: flex; height: 10px">
+<span style="flex: 1; background: #2148C0"></span><span style="flex: 1; background: #1F9A46"></span><span style="flex: 1; background: #23252E"></span><span style="flex: 1; background: #E2B657"></span><span style="flex: 1; background: #C22A26"></span><span style="flex: 1; background: #7A3BC0"></span><span style="flex: 1; background: #A56A32"></span>
+</div>
+</section>
+
+<!-- BANDEAU HORAIRES -->
+<section aria-label="Nos rendez-vous" style="border-bottom: 1px solid #1E2029; overflow: hidden; padding: 20px 0">
+<div style="display: flex; width: max-content; animation: slide 60s linear infinite">
+
+<span style="display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; font-family: 'Instrument Serif', serif; font-size: 26px; white-space: nowrap"><span>Dimanche · Culte dominical · 8h – 11h30</span><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #E2B657"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; font-family: 'Instrument Serif', serif; font-size: 26px; white-space: nowrap"><span>Mercredi Extraordinaire · 18h – 20h30</span><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #E2B657"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; font-family: 'Instrument Serif', serif; font-size: 26px; white-space: nowrap"><span>Cri de victoire · lundis, mercredis et vendredis · 23h – 0h30</span><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #E2B657"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; font-family: 'Instrument Serif', serif; font-size: 26px; white-space: nowrap"><span>Photizo · 1er samedi du mois · 15h – 17h30</span><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #E2B657"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; font-family: 'Instrument Serif', serif; font-size: 26px; white-space: nowrap"><span>48h de prières · les 1er et 2 de chaque mois</span><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #E2B657"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; font-family: 'Instrument Serif', serif; font-size: 26px; white-space: nowrap"><span>En direct sur YouTube et Facebook</span><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #E2B657"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; font-family: 'Instrument Serif', serif; font-size: 26px; white-space: nowrap"><span>Dimanche · Culte dominical · 8h – 11h30</span><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #E2B657"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; font-family: 'Instrument Serif', serif; font-size: 26px; white-space: nowrap"><span>Mercredi Extraordinaire · 18h – 20h30</span><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #E2B657"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; font-family: 'Instrument Serif', serif; font-size: 26px; white-space: nowrap"><span>Cri de victoire · lundis, mercredis et vendredis · 23h – 0h30</span><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #E2B657"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; font-family: 'Instrument Serif', serif; font-size: 26px; white-space: nowrap"><span>Photizo · 1er samedi du mois · 15h – 17h30</span><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #E2B657"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; font-family: 'Instrument Serif', serif; font-size: 26px; white-space: nowrap"><span>48h de prières · les 1er et 2 de chaque mois</span><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #E2B657"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; font-family: 'Instrument Serif', serif; font-size: 26px; white-space: nowrap"><span>En direct sur YouTube et Facebook</span><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #E2B657"></span></span>
+
+</div>
+</section>
+
+<!-- A LA UNE -->
+<section id="une" style="max-width: 1240px; margin: 0 auto; padding: 112px 24px; display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 40px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="font-size: 13px; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; color: #F6D98B">À la une · Dernière prédication</p>
+<h2 style="font-family: 'Instrument Serif', serif; font-size: clamp(48px, 6.4vw, 96px); line-height: .98">Méga Traversée <span style="font-style: italic; color: #E2B657">2026 – 2027</span></h2>
+</div>
+<p style="font-size: 16px; line-height: 1.65; color: #B8B4A6; max-width: 340px">Diffusée dans la nuit du 31 décembre 2026 sur la chaîne EGLISE ABMCI. À revoir en intégralité.</p>
+</div>
+<a href="https://www.youtube.com/watch?v=X_BU6PZ-rFg" aria-label="Regarder MÉGA TRAVERSÉE 2026 - 2027 sur YouTube" style="position: relative; display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 16 / 7.4; min-height: 300px; box-sizing: border-box; padding: clamp(20px, 3vw, 40px); border-radius: 32px; overflow: hidden; border: 1px solid rgba(246,217,139,.3); background: radial-gradient(90% 120% at 50% 118%, #C9781C 0%, #6B2E0C 30%, #1A0E0A 62%, #0B0C12 100%)">
+<span aria-hidden="true" style="position: absolute; inset: 0; display: flex; justify-content: space-evenly; opacity: .16"><span style="width: 5%; background: #2148C0"></span><span style="width: 5%; background: #1F9A46"></span><span style="width: 5%; background: #000"></span><span style="width: 5%; background: #E2B657"></span><span style="width: 5%; background: #C22A26"></span><span style="width: 5%; background: #7A3BC0"></span><span style="width: 5%; background: #A56A32"></span></span>
+<span style="position: relative; align-self: flex-start; background: #C8102E; color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; padding: 9px 16px; border-radius: 999px">Rediffusion</span>
+<span aria-hidden="true" style="position: relative; align-self: center; width: 112px; height: 112px; border-radius: 50%; background: linear-gradient(135deg, #FFF3CC, #E2B657); display: flex; align-items: center; justify-content: center; animation: pulse 2.2s ease-out infinite"><svg width="38" height="38" viewBox="0 0 24 24" fill="#171105"><path d="M8 5v14l11-7z"/></svg></span>
+<span style="position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-size: 14px; font-weight: 700; color: #F4EFE3"><span>EGLISE ABMCI · YouTube</span><span>Durée 4 h 01</span></span>
+</a>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0 40px">
+
+<a href="https://www.youtube.com/watch?v=r3j2aRPlZiU" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-top: 1px solid #2A2C36">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #B8B4A6">51 min</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 27px; line-height: 1.15">Mega Crossover 2026 – 2027</span>
+</a>
+
+<a href="https://www.youtube.com/watch?v=WZfb2YwA6uw" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-top: 1px solid #2A2C36">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #B8B4A6">2 h 59</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 27px; line-height: 1.15">3 jours de jeûne et prière · Jour 03</span>
+</a>
+
+<a href="https://www.youtube.com/watch?v=OhifJuD0ZpE" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 0; border-top: 1px solid #2A2C36">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #B8B4A6">2 h 31</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 27px; line-height: 1.15">Dîner Gala de Noël 2026</span>
+</a>
+
+</div>
+</section>
+
+<!-- PROGRAMME -->
+<section id="programme" style="max-width: 1240px; margin: 0 auto; padding: 0 24px 120px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 40px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="font-size: 13px; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; color: #F6D98B">Le programme de l’église</p>
+<h2 style="font-family: 'Instrument Serif', serif; font-size: clamp(44px, 5.6vw, 84px); line-height: 1">Nos <span style="font-style: italic; color: #E2B657">rendez-vous</span></h2>
+</div>
+<p style="font-size: 15.5px; line-height: 1.65; color: #B8B4A6; max-width: 380px">Cathédrale ABMCI, Cité de la Grâce. Riviera Palmeraie Saint-Viateur, près du collège La Pérouse, Abidjan. Infoline +225 07 68 22 12 72.</p>
+</div>
+<div style="display: flex; flex-direction: column; border-bottom: 1px solid #2A2C36">
+
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px; padding: 26px 0; border-top: 1px solid #2A2C36">
+<span style="flex: 0 1 300px; font-size: 13px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #B8B4A6">Tous les dimanches</span>
+<span style="flex: 1 1 300px; font-family: 'Instrument Serif', serif; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.05">Culte dominical</span>
+<span style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: clamp(26px, 2.6vw, 38px); color: #E2B657; white-space: nowrap">8h – 11h30</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px; padding: 26px 0; border-top: 1px solid #2A2C36">
+<span style="flex: 0 1 300px; font-size: 13px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #B8B4A6">Tous les mercredis</span>
+<span style="flex: 1 1 300px; font-family: 'Instrument Serif', serif; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.05">Mercredi Extraordinaire</span>
+<span style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: clamp(26px, 2.6vw, 38px); color: #E2B657; white-space: nowrap">18h – 20h30</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px; padding: 26px 0; border-top: 1px solid #2A2C36">
+<span style="flex: 0 1 300px; font-size: 13px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #B8B4A6">Lundis, mercredis et vendredis</span>
+<span style="flex: 1 1 300px; font-family: 'Instrument Serif', serif; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.05">Cri de victoire</span>
+<span style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: clamp(26px, 2.6vw, 38px); color: #E2B657; white-space: nowrap">23h – 0h30</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px; padding: 26px 0; border-top: 1px solid #2A2C36">
+<span style="flex: 0 1 300px; font-size: 13px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #B8B4A6">1er samedi du mois</span>
+<span style="flex: 1 1 300px; font-family: 'Instrument Serif', serif; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.05">Photizo</span>
+<span style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: clamp(26px, 2.6vw, 38px); color: #E2B657; white-space: nowrap">15h – 17h30</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px; padding: 26px 0; border-top: 1px solid #2A2C36">
+<span style="flex: 0 1 300px; font-size: 13px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #B8B4A6">Les 1er et 2 de chaque mois</span>
+<span style="flex: 1 1 300px; font-family: 'Instrument Serif', serif; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.05">48h de prières</span>
+<span style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: clamp(26px, 2.6vw, 38px); color: #E2B657; white-space: nowrap">24h/24</span>
+</div>
+
+</div>
+</section>
+
+<!-- COUPLE PASTORAL -->
+<section id="pasteurs" style="background: #0D1634">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 24px 0; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 48px 72px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 26px; padding-bottom: 112px">
+<p style="font-size: 13px; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; color: #F6D98B">Un mot du Pasteur</p>
+<p style="font-family: 'Instrument Serif', serif; font-size: clamp(38px, 4.6vw, 66px); line-height: 1.04">« Le premier mois de l’année donne le ton à <span style="font-style: italic; color: #E2B657">toute l’année.</span> »</p>
+<p style="font-size: 17px; line-height: 1.7; color: #C5CAE0; max-width: 520px">Bonne et sainte année 2027, année de la Sagesse divine ! Cette année, Dieu veut faire de nous des bâtisseurs selon son cœur.</p>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-weight: 800; font-size: 16px">Pasteur Alexandre Amazou</span>
+<span style="font-size: 14.5px; color: #C5CAE0">Président des Églises ABMCI-MONDE</span>
+</div>
+</div>
+<figure style="flex: 1 1 460px; min-width: 0; margin: 0; position: relative">
+<img src="../public/images/couple.jpg" alt="Le Pasteur Alexandre Amazou en smoking et la Pasteure Laurette Amazou en robe bleue, souriants" style="display: block; width: 100%; aspect-ratio: 5 / 3.2; object-fit: cover; object-position: center top; border-radius: 28px 28px 0 0">
+<figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 70px 24px 22px; text-align: center; background: linear-gradient(180deg, rgba(13,22,52,0), #0D1634 72%); font-size: 13px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #F6D98B">Past. Alexandre et Past. Laurette Amazou · Principal ABMCI</figcaption>
+</figure>
+</div>
+</section>
+
+<!-- SEPT COLONNES -->
+<section id="colonnes" style="max-width: 1240px; margin: 0 auto; padding: 120px 24px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center">
+<p style="font-size: 13px; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; color: #F6D98B">Thème de l’année · Proverbes 9:1</p>
+<h2 style="font-family: 'Instrument Serif', serif; font-size: clamp(44px, 6vw, 92px); line-height: 1; max-width: 980px">La sagesse a bâti sa maison, elle a taillé ses <span style="font-style: italic; color: #E2B657">sept colonnes.</span></h2>
+<p style="font-size: 16px; color: #B8B4A6">Touchez une colonne pour découvrir ce que porte sa couleur.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: flex-end">
+<div role="group" aria-label="Les sept colonnes de la sagesse" style="flex: 1.4 1 340px; min-width: 0; display: flex; align-items: flex-end; gap: clamp(5px, 1.2vw, 16px); height: 400px; border-bottom: 10px solid #E2B657; border-radius: 0 0 4px 4px">
+
+<button type="button" aria-pressed="false" aria-label="Colonne bleue : La révélation et l’obéissance céleste." style="flex: 1; min-width: 0; height: 74%; padding: 0; border: 0; border-top: 16px solid #E2B657; border-radius: 10px 10px 0 0; background: linear-gradient(180deg, #3A66F0 0%, #142C86 100%); box-shadow: none; opacity: .72; transition: height .45s cubic-bezier(.2,.8,.2,1), opacity .3s"></button>
+
+<button type="button" aria-pressed="false" aria-label="Colonne verte : La croissance et la fécondité." style="flex: 1; min-width: 0; height: 74%; padding: 0; border: 0; border-top: 16px solid #E2B657; border-radius: 10px 10px 0 0; background: linear-gradient(180deg, #35C566 0%, #0F5A26 100%); box-shadow: none; opacity: .72; transition: height .45s cubic-bezier(.2,.8,.2,1), opacity .3s"></button>
+
+<button type="button" aria-pressed="false" aria-label="Colonne noire : La profondeur des mystères divins." style="flex: 1; min-width: 0; height: 74%; padding: 0; border: 0; border-top: 16px solid #E2B657; border-radius: 10px 10px 0 0; background: linear-gradient(180deg, #3A3D4A 0%, #111217 100%); box-shadow: none; opacity: .72; transition: height .45s cubic-bezier(.2,.8,.2,1), opacity .3s"></button>
+
+<button type="button" aria-pressed="true" aria-label="Colonne dorée : La gloire et la valeur spirituelle." style="flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; border-top: 16px solid #E2B657; border-radius: 10px 10px 0 0; background: linear-gradient(180deg, #FBE6A4 0%, #B98922 100%); box-shadow: 0 0 70px #FBE6A4; opacity: 1; transition: height .45s cubic-bezier(.2,.8,.2,1), opacity .3s"></button>
+
+<button type="button" aria-pressed="false" aria-label="Colonne rouge : La rédemption et le sacrifice." style="flex: 1; min-width: 0; height: 74%; padding: 0; border: 0; border-top: 16px solid #E2B657; border-radius: 10px 10px 0 0; background: linear-gradient(180deg, #EE4B41 0%, #7E1512 100%); box-shadow: none; opacity: .72; transition: height .45s cubic-bezier(.2,.8,.2,1), opacity .3s"></button>
+
+<button type="button" aria-pressed="false" aria-label="Colonne violette : La royauté et la dignité." style="flex: 1; min-width: 0; height: 74%; padding: 0; border: 0; border-top: 16px solid #E2B657; border-radius: 10px 10px 0 0; background: linear-gradient(180deg, #A566F2 0%, #4A1D86 100%); box-shadow: none; opacity: .72; transition: height .45s cubic-bezier(.2,.8,.2,1), opacity .3s"></button>
+
+<button type="button" aria-pressed="false" aria-label="Colonne bronze : La résistance et la stabilité." style="flex: 1; min-width: 0; height: 74%; padding: 0; border: 0; border-top: 16px solid #E2B657; border-radius: 10px 10px 0 0; background: linear-gradient(180deg, #D79A55 0%, #6E431B 100%); box-shadow: none; opacity: .72; transition: height .45s cubic-bezier(.2,.8,.2,1), opacity .3s"></button>
+
+</div>
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding-bottom: 10px">
+<span style="font-size: 13px; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; color: #F6D98B">Colonne 4 sur 7</span>
+<h3 style="font-family: 'Instrument Serif', serif; font-size: clamp(40px, 4.4vw, 64px); line-height: 1">La colonne <span style="font-style: italic">dorée</span></h3>
+<p style="font-size: 21px; line-height: 1.5; color: #F4EFE3">La gloire et la valeur spirituelle.</p>
+<p style="font-size: 14px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #B8B4A6">Apocalypse 21:18</p>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0 40px">
+
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 24px 0; border-top: 1px solid #2A2C36">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: #F6D98B">Par la sagesse</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 32px; line-height: 1.15">La maison s’élève</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 24px 0; border-top: 1px solid #2A2C36">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: #F6D98B">Par l’intelligence</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 32px; line-height: 1.15">Elle s’affermit</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 24px 0; border-top: 1px solid #2A2C36">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: #F6D98B">Par la science</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 32px; line-height: 1.15">Les chambres se remplissent</span>
+</div>
+
+</div>
+</section>
+
+<!-- THEME DU MOIS -->
+<section id="mois" style="background: #102A17">
+<img src="../public/images/premices-banniere.jpg" alt="Visuel du thème de janvier 2027 : « Mois des Prémices à Dieu », Proverbes 3:9, entre deux épis de blé sur fond vert" style="display: block; width: 100%; aspect-ratio: 2000 / 791; object-fit: cover">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 104px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-end">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="font-size: 13px; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; color: #E9C877">Thème du mois · Janvier 2027</p>
+<h2 style="font-family: 'Instrument Serif', serif; font-size: clamp(42px, 5vw, 76px); line-height: 1">Mois des prémices <span style="font-style: italic; color: #E9C877">à Dieu</span></h2>
+</div>
+<p style="flex: 1 1 380px; min-width: 0; font-size: 17px; line-height: 1.7; color: #CFE0CF">En janvier, nous donnons à Dieu la première place : le premier de notre temps, le premier de nos biens, le premier de notre cœur. « Alors tes greniers seront remplis d’abondance. »</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px">
+
+<div style="background: rgba(255,255,255,.06); border: 1px solid rgba(233,200,119,.28); border-radius: 20px; padding: 26px 24px; display: flex; flex-direction: column; gap: 28px; min-height: 170px">
+<span style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: 44px; line-height: 1; color: #E9C877">I</span>
+<span style="display: flex; flex-direction: column; gap: 6px; margin-top: auto"><span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #CFE0CF">Jours 1 à 7</span><span style="font-family: 'Instrument Serif', serif; font-size: 25px; line-height: 1.15">Donner à Dieu la première place</span></span>
+</div>
+
+<div style="background: rgba(255,255,255,.06); border: 1px solid rgba(233,200,119,.28); border-radius: 20px; padding: 26px 24px; display: flex; flex-direction: column; gap: 28px; min-height: 170px">
+<span style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: 44px; line-height: 1; color: #E9C877">II</span>
+<span style="display: flex; flex-direction: column; gap: 6px; margin-top: auto"><span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #CFE0CF">Jours 8 à 14</span><span style="font-family: 'Instrument Serif', serif; font-size: 25px; line-height: 1.15">Le premier de mon temps</span></span>
+</div>
+
+<div style="background: rgba(255,255,255,.06); border: 1px solid rgba(233,200,119,.28); border-radius: 20px; padding: 26px 24px; display: flex; flex-direction: column; gap: 28px; min-height: 170px">
+<span style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: 44px; line-height: 1; color: #E9C877">III</span>
+<span style="display: flex; flex-direction: column; gap: 6px; margin-top: auto"><span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #CFE0CF">Jours 15 à 21</span><span style="font-family: 'Instrument Serif', serif; font-size: 25px; line-height: 1.15">Le premier de mes biens</span></span>
+</div>
+
+<div style="background: rgba(255,255,255,.06); border: 1px solid rgba(233,200,119,.28); border-radius: 20px; padding: 26px 24px; display: flex; flex-direction: column; gap: 28px; min-height: 170px">
+<span style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: 44px; line-height: 1; color: #E9C877">IV</span>
+<span style="display: flex; flex-direction: column; gap: 6px; margin-top: auto"><span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #CFE0CF">Jours 22 à 28</span><span style="font-family: 'Instrument Serif', serif; font-size: 25px; line-height: 1.15">Le premier de mon cœur</span></span>
+</div>
+
+<div style="background: rgba(255,255,255,.06); border: 1px solid rgba(233,200,119,.28); border-radius: 20px; padding: 26px 24px; display: flex; flex-direction: column; gap: 28px; min-height: 170px">
+<span style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: 44px; line-height: 1; color: #E9C877">V</span>
+<span style="display: flex; flex-direction: column; gap: 6px; margin-top: auto"><span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #CFE0CF">Jours 29 à 31</span><span style="font-family: 'Instrument Serif', serif; font-size: 25px; line-height: 1.15">Des greniers remplis</span></span>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- DEVOTIONNEL -->
+<section id="devotionnel" style="max-width: 1240px; margin: 0 auto; padding: 120px 24px 72px; display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 40px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="font-size: 13px; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; color: #F6D98B">Dévotionnel du mois · Extrait gratuit</p>
+<h2 style="font-family: 'Instrument Serif', serif; font-size: clamp(48px, 6.4vw, 96px); line-height: .98">Le premier <span style="font-style: italic; color: #E2B657">pour Dieu</span></h2>
+</div>
+<div role="group" aria-label="Choisir un jour de l’extrait" style="display: flex; flex-wrap: wrap; gap: 8px">
+
+<button type="button" aria-pressed="true" aria-label="Jour 1 : Le premier jour pour Dieu" style="width: 58px; height: 68px; padding: 0; border-radius: 12px; overflow: hidden; border: 1.5px solid #E2B657; background: #F4EFE3; color: #171105; display: flex; flex-direction: column">
+<span aria-hidden="true" style="height: 21px; display: flex; align-items: center; justify-content: center; background: #E2B657; color: #171105; font-size: 10px; font-weight: 800; letter-spacing: .14em">JANV</span>
+<span style="flex: 1; display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 32px; line-height: 1">1</span>
+</button>
+
+<button type="button" aria-pressed="false" aria-label="Jour 2 : À la maison de l’Éternel" style="width: 58px; height: 68px; padding: 0; border-radius: 12px; overflow: hidden; border: 1.5px solid #5A5645; background: #12131A; color: #F4EFE3; display: flex; flex-direction: column">
+<span aria-hidden="true" style="height: 21px; display: flex; align-items: center; justify-content: center; background: #2E3040; color: #D9D4C4; font-size: 10px; font-weight: 800; letter-spacing: .14em">JANV</span>
+<span style="flex: 1; display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 32px; line-height: 1">2</span>
+</button>
+
+<button type="button" aria-pressed="false" aria-label="Jour 3 : Premièrement le royaume" style="width: 58px; height: 68px; padding: 0; border-radius: 12px; overflow: hidden; border: 1.5px solid #5A5645; background: #12131A; color: #F4EFE3; display: flex; flex-direction: column">
+<span aria-hidden="true" style="height: 21px; display: flex; align-items: center; justify-content: center; background: #2E3040; color: #D9D4C4; font-size: 10px; font-weight: 800; letter-spacing: .14em">JANV</span>
+<span style="flex: 1; display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 32px; line-height: 1">3</span>
+</button>
+
+<button type="button" aria-pressed="false" aria-label="Jour 4 : Le meilleur, pas le reste" style="width: 58px; height: 68px; padding: 0; border-radius: 12px; overflow: hidden; border: 1.5px solid #5A5645; background: #12131A; color: #F4EFE3; display: flex; flex-direction: column">
+<span aria-hidden="true" style="height: 21px; display: flex; align-items: center; justify-content: center; background: #2E3040; color: #D9D4C4; font-size: 10px; font-weight: 800; letter-spacing: .14em">JANV</span>
+<span style="flex: 1; display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 32px; line-height: 1">4</span>
+</button>
+
+<button type="button" aria-pressed="false" aria-label="Jour 5 : Ton premier amour" style="width: 58px; height: 68px; padding: 0; border-radius: 12px; overflow: hidden; border: 1.5px solid #5A5645; background: #12131A; color: #F4EFE3; display: flex; flex-direction: column">
+<span aria-hidden="true" style="height: 21px; display: flex; align-items: center; justify-content: center; background: #2E3040; color: #D9D4C4; font-size: 10px; font-weight: 800; letter-spacing: .14em">JANV</span>
+<span style="flex: 1; display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 32px; line-height: 1">5</span>
+</button>
+
+<button type="button" aria-pressed="false" aria-label="Jour 6 : Aucun autre devant sa face" style="width: 58px; height: 68px; padding: 0; border-radius: 12px; overflow: hidden; border: 1.5px solid #5A5645; background: #12131A; color: #F4EFE3; display: flex; flex-direction: column">
+<span aria-hidden="true" style="height: 21px; display: flex; align-items: center; justify-content: center; background: #2E3040; color: #D9D4C4; font-size: 10px; font-weight: 800; letter-spacing: .14em">JANV</span>
+<span style="flex: 1; display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 32px; line-height: 1">6</span>
+</button>
+
+<button type="button" aria-pressed="false" aria-label="Jour 7 : En tout le premier" style="width: 58px; height: 68px; padding: 0; border-radius: 12px; overflow: hidden; border: 1.5px solid #5A5645; background: #12131A; color: #F4EFE3; display: flex; flex-direction: column">
+<span aria-hidden="true" style="height: 21px; display: flex; align-items: center; justify-content: center; background: #2E3040; color: #D9D4C4; font-size: 10px; font-weight: 800; letter-spacing: .14em">JANV</span>
+<span style="flex: 1; display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 32px; line-height: 1">7</span>
+</button>
+
+</div>
+</div>
+<article style="display: flex; flex-wrap: wrap; border-radius: 28px; overflow: hidden; background: #F4EFE3; color: #1A1712; box-shadow: 0 40px 120px rgba(226,182,87,.16)">
+<div style="flex: 1 1 380px; min-width: 0; box-sizing: border-box; padding: clamp(28px, 4.4vw, 60px); background: #EAE2CF; display: flex; flex-direction: column; gap: 22px">
+<span style="font-size: 13px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #1F5A30">Vendredi 1er janvier · Jour 1</span>
+<h3 style="font-family: 'Instrument Serif', serif; font-size: clamp(40px, 4.2vw, 60px); line-height: 1">Le premier jour pour Dieu</h3>
+<p style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: 25px; line-height: 1.35; color: #3A3324">« Honore l’Éternel avec tes biens, et avec les prémices de tout ton revenu. »</p>
+<span style="font-size: 13px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #6E5410">Proverbes 3:9</span>
+<div style="margin-top: auto; padding-top: 18px; display: flex; align-items: center; gap: 18px">
+<img src="../public/images/devotionnel-janvier.jpg" alt="Couverture du dévotionnel « Le premier pour Dieu », janvier 2027" style="width: 84px; border-radius: 4px; box-shadow: 0 12px 28px rgba(26,23,18,.3); transform: rotate(-4deg)">
+<span style="font-size: 14px; line-height: 1.55; color: #4A4333">Collection La Sagesse divine, volume 1<br><strong>Lecture du jour : Proverbes 3:1-10</strong></span>
+</div>
+</div>
+<div style="flex: 1.25 1 420px; min-width: 0; box-sizing: border-box; padding: clamp(28px, 4.4vw, 60px); display: flex; flex-direction: column; gap: 18px">
+<p style="font-size: 17px; line-height: 1.8">Bonne et heureuse année, bien-aimé ! Tu tiens entre tes mains une année encore intacte, et le Seigneur te demande un premier geste : lui donner le premier.</p>
+<p style="font-size: 17px; line-height: 1.8">Les prémices, ce sont les premiers fruits de la récolte. L’Israélite apportait la première gerbe à Dieu avant de savoir si la moisson serait bonne. C’est toute la foi des prémices : donner avant de voir.</p>
+<p style="font-size: 17px; line-height: 1.8">Aujourd’hui, offre-lui ta première heure, tes premières paroles, ta première décision. Avant les vœux et les fêtes, dis-lui : « Cette année t’appartient. »</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 10px">
+<div style="flex: 1 1 240px; border: 1px solid #D6CCB4; border-radius: 16px; padding: 20px 22px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #6E5410">Prions</span>
+<span style="font-size: 15.5px; line-height: 1.65">Éternel, je te donne les prémices de 2027 : mon temps, mes biens, mes projets et mon cœur. Sois le premier en tout cette année. Amen.</span>
+</div>
+<div style="flex: 1 1 240px; background: #07080C; color: #F4EFE3; border-radius: 16px; padding: 20px 22px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #F6D98B">Je déclare</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 23px; line-height: 1.3">2027 commence avec Dieu. Je l’honore avec les prémices de tout ce que j’ai.</span>
+</div>
+</div>
+</div>
+</article>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px">
+<a href="https://librairie.abmci.com" style="background: linear-gradient(135deg, #F6D98B, #C9962E); color: #171105; font-weight: 800; font-size: 15px; padding: 17px 30px; border-radius: 999px">Obtenir le dévotionnel · 1 000 F CFA</a>
+<span style="font-size: 14.5px; color: #B8B4A6">Les 31 jours sont dans le livre · édition de poche à l’église, broché sur Amazon</span>
+</div>
+</section>
+
+<!-- COLLECTION -->
+<section id="collection" style="padding: 48px 0 120px; display: flex; flex-direction: column; gap: 36px">
+<div style="max-width: 1240px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 40px">
+<h2 style="font-family: 'Instrument Serif', serif; font-size: clamp(38px, 4.4vw, 64px); line-height: 1">Douze mois, <span style="font-style: italic; color: #E2B657">douze volumes</span></h2>
+<p style="font-size: 15px; color: #B8B4A6">Collection La Sagesse divine · faites défiler →</p>
+</div>
+<div class="strip" role="group" aria-label="Les douze dévotionnels de 2027" style="display: flex; gap: 22px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px max(24px, calc((100% - 1192px) / 2)) 22px">
+
+<div style="flex: 0 0 232px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px">
+<img src="../public/images/devotionnels/vol01.jpg" alt="Couverture du dévotionnel de janvier 2027 : Le premier pour Dieu" style="width: 100%; aspect-ratio: 376 / 572; object-fit: cover; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 24px 50px rgba(0,0,0,.55)">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #F6D98B">Janvier 2027</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">Le premier pour Dieu</span>
+<span style="font-size: 13.5px; line-height: 1.5; color: #B8B4A6">Mois des prémices à Dieu · Proverbes 3:9</span>
+</div>
+
+<div style="flex: 0 0 232px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px">
+<img src="../public/images/devotionnels/vol02.jpg" alt="Couverture du dévotionnel de février 2027 : Toujours joyeux" style="width: 100%; aspect-ratio: 376 / 572; object-fit: cover; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 24px 50px rgba(0,0,0,.55)">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #F6D98B">Février 2027</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">Toujours joyeux</span>
+<span style="font-size: 13.5px; line-height: 1.5; color: #B8B4A6">Mois de la réjouissance et de la gratitude · 1 Thessaloniciens 5:16-18</span>
+</div>
+
+<div style="flex: 0 0 232px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px">
+<img src="../public/images/devotionnels/vol03.jpg" alt="Couverture du dévotionnel de mars 2027 : Vous serez mes témoins" style="width: 100%; aspect-ratio: 376 / 572; object-fit: cover; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 24px 50px rgba(0,0,0,.55)">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #F6D98B">Mars 2027</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">Vous serez mes témoins</span>
+<span style="font-size: 13.5px; line-height: 1.5; color: #B8B4A6">Mois du témoignage et de la grande commission · Actes 1:8</span>
+</div>
+
+<div style="flex: 0 0 232px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px">
+<img src="../public/images/devotionnels/vol04.jpg" alt="Couverture du dévotionnel de avril 2027 : Il est ressuscité" style="width: 100%; aspect-ratio: 376 / 572; object-fit: cover; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 24px 50px rgba(0,0,0,.55)">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #F6D98B">Avril 2027</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">Il est ressuscité</span>
+<span style="font-size: 13.5px; line-height: 1.5; color: #B8B4A6">Mois de la célébration et de la résurrection · Marc 16:6</span>
+</div>
+
+<div style="flex: 0 0 232px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px">
+<img src="../public/images/devotionnels/vol05.jpg" alt="Couverture du dévotionnel de mai 2027 : Une grâce qui déborde" style="width: 100%; aspect-ratio: 376 / 572; object-fit: cover; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 24px 50px rgba(0,0,0,.55)">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #F6D98B">Mai 2027</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">Une grâce qui déborde</span>
+<span style="font-size: 13.5px; line-height: 1.5; color: #B8B4A6">Mois des grâces abondantes · 2 Corinthiens 4:15</span>
+</div>
+
+<div style="flex: 0 0 232px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px">
+<img src="../public/images/devotionnels/vol06.jpg" alt="Couverture du dévotionnel de juin 2027 : Que sa face t’éclaire" style="width: 100%; aspect-ratio: 376 / 572; object-fit: cover; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 24px 50px rgba(0,0,0,.55)">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #F6D98B">Juin 2027</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">Que sa face t’éclaire</span>
+<span style="font-size: 13.5px; line-height: 1.5; color: #B8B4A6">Mois des rencontres stratégiques · Nombres 6:24-26</span>
+</div>
+
+<div style="flex: 0 0 232px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px">
+<img src="../public/images/devotionnels/vol07.jpg" alt="Couverture du dévotionnel de juillet 2027 : Venez à moi" style="width: 100%; aspect-ratio: 376 / 572; object-fit: cover; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 24px 50px rgba(0,0,0,.55)">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #F6D98B">Juillet 2027</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">Venez à moi</span>
+<span style="font-size: 13.5px; line-height: 1.5; color: #B8B4A6">Mois du repos de tous côtés · Matthieu 11:28-30</span>
+</div>
+
+<div style="flex: 0 0 232px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px">
+<img src="../public/images/devotionnels/vol08.jpg" alt="Couverture du dévotionnel de août 2027 : La force pour acquérir" style="width: 100%; aspect-ratio: 376 / 572; object-fit: cover; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 24px 50px rgba(0,0,0,.55)">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #F6D98B">Août 2027</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">La force pour acquérir</span>
+<span style="font-size: 13.5px; line-height: 1.5; color: #B8B4A6">Mois des acquisitions matérielles et spirituelles · Deutéronome 8:17-18</span>
+</div>
+
+<div style="flex: 0 0 232px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px">
+<img src="../public/images/devotionnels/vol09.jpg" alt="Couverture du dévotionnel de septembre 2027 : Qu’il est doux d’être unis" style="width: 100%; aspect-ratio: 376 / 572; object-fit: cover; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 24px 50px rgba(0,0,0,.55)">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #F6D98B">Septembre 2027</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">Qu’il est doux d’être unis</span>
+<span style="font-size: 13.5px; line-height: 1.5; color: #B8B4A6">Mois de la famille et de l’unité · Psaume 133:1</span>
+</div>
+
+<div style="flex: 0 0 232px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px">
+<img src="../public/images/devotionnels/vol10.jpg" alt="Couverture du dévotionnel de octobre 2027 : Par le sang de l’Agneau" style="width: 100%; aspect-ratio: 376 / 572; object-fit: cover; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 24px 50px rgba(0,0,0,.55)">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #F6D98B">Octobre 2027</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">Par le sang de l’Agneau</span>
+<span style="font-size: 13.5px; line-height: 1.5; color: #B8B4A6">Mois de la domination totale sur le monde des ténèbres · Apocalypse 12:11</span>
+</div>
+
+<div style="flex: 0 0 232px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px">
+<img src="../public/images/devotionnels/vol11.jpg" alt="Couverture du dévotionnel de novembre 2027 : Un sacrifice vivant" style="width: 100%; aspect-ratio: 376 / 572; object-fit: cover; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 24px 50px rgba(0,0,0,.55)">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #F6D98B">Novembre 2027</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">Un sacrifice vivant</span>
+<span style="font-size: 13.5px; line-height: 1.5; color: #B8B4A6">Mois de la consécration et du service à Dieu · Romains 12:1</span>
+</div>
+
+<div style="flex: 0 0 232px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px">
+<img src="../public/images/devotionnels/vol12.jpg" alt="Couverture du dévotionnel de décembre 2027 : Discerner ce qui vient d’en haut" style="width: 100%; aspect-ratio: 376 / 572; object-fit: cover; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 24px 50px rgba(0,0,0,.55)">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #F6D98B">Décembre 2027</span>
+<span style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">Discerner ce qui vient d’en haut</span>
+<span style="font-size: 13.5px; line-height: 1.5; color: #B8B4A6">Mois de la spiritualité et du discernement · Colossiens 1:16</span>
+</div>
+
+</div>
+</section>
+
+<!-- APP -->
+<section id="app" style="background: linear-gradient(160deg, #1B1464 0%, #2A1C8C 55%, #4A2BC2 100%); overflow: hidden">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 24px 0; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-end">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 26px; padding-bottom: 112px">
+<p style="font-size: 13px; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; color: #F6D98B">Application mobile · Alliance Connect</p>
+<h2 style="font-family: 'Instrument Serif', serif; font-size: clamp(52px, 7vw, 108px); line-height: .94">Votre Église, <span style="font-style: italic; color: #F6D98B">partout</span> avec vous.</h2>
+<p style="font-size: 17.5px; line-height: 1.7; color: #DDD9F7; max-width: 520px">Le thème du mois, la Parole du jour, les cultes en direct, le mur de prières et vos dons : sept univers réunis dans une seule application.</p>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px">
+
+<li style="border: 1px solid rgba(255,255,255,.34); border-radius: 999px; padding: 10px 18px; font-size: 14.5px; font-weight: 600">Vie spirituelle</li>
+
+<li style="border: 1px solid rgba(255,255,255,.34); border-radius: 999px; padding: 10px 18px; font-size: 14.5px; font-weight: 600">Église en ligne</li>
+
+<li style="border: 1px solid rgba(255,255,255,.34); border-radius: 999px; padding: 10px 18px; font-size: 14.5px; font-weight: 600">Communauté</li>
+
+<li style="border: 1px solid rgba(255,255,255,.34); border-radius: 999px; padding: 10px 18px; font-size: 14.5px; font-weight: 600">Grandir</li>
+
+<li style="border: 1px solid rgba(255,255,255,.34); border-radius: 999px; padding: 10px 18px; font-size: 14.5px; font-weight: 600">Entraide et social</li>
+
+<li style="border: 1px solid rgba(255,255,255,.34); border-radius: 999px; padding: 10px 18px; font-size: 14.5px; font-weight: 600">Vie professionnelle</li>
+
+<li style="border: 1px solid rgba(255,255,255,.34); border-radius: 999px; padding: 10px 18px; font-size: 14.5px; font-weight: 600">Mon Église</li>
+
+</ul>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px; padding-top: 8px">
+<a href="#app" style="background: #fff; color: #1B1464; font-weight: 800; font-size: 15px; padding: 17px 30px; border-radius: 999px">Télécharger sur Google Play</a>
+<span style="font-size: 14.5px; color: #DDD9F7">Gratuite · Android 7 ou plus · bientôt sur iPhone</span>
+</div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; justify-content: center; align-items: flex-end; gap: 24px">
+<img src="../public/images/app-accueil.png" alt="Écran d’accueil d’Alliance Connect : thème de l’année, thème du mois et Parole du jour" style="width: 48%; max-width: 290px; border-radius: 36px 36px 0 0; border: 8px solid #0B0B2B; border-bottom: 0; display: block; box-shadow: 0 -20px 80px rgba(246,217,139,.25); animation: bob 7s ease-in-out infinite">
+<img src="../public/images/app-decouvrir.png" alt="Écran Découvrir d’Alliance Connect : assistant spirituel, Bible, prières, agenda et vidéos" style="width: 40%; max-width: 240px; border-radius: 30px 30px 0 0; border: 8px solid #0B0B2B; border-bottom: 0; display: block; animation: bob 7s ease-in-out -3.5s infinite">
+</div>
+</div>
+</section>
+
+<!-- DON -->
+<section style="max-width: 920px; margin: 0 auto; padding: 120px 24px; display: flex; flex-direction: column; align-items: center; gap: 28px; text-align: center">
+<p style="font-size: 13px; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; color: #F6D98B">Soutenir l’œuvre</p>
+<p style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: clamp(32px, 4.2vw, 58px); line-height: 1.15">« Que chacun donne comme il l’a résolu en son cœur, sans tristesse ni contrainte ; car Dieu aime celui qui donne avec joie. »</p>
+<p style="font-size: 13px; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; color: #B8B4A6">2 Corinthiens 9:7</p>
+<a href="https://abmci.com/don" style="background: linear-gradient(135deg, #F6D98B, #C9962E); color: #171105; font-weight: 800; font-size: 15.5px; padding: 18px 36px; border-radius: 999px">Faire un don</a>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact" style="border-top: 1px solid #1E2029; color: #B8B4A6">
+<div aria-hidden="true" style="display: flex; height: 6px"><span style="flex: 1; background: #2148C0"></span><span style="flex: 1; background: #1F9A46"></span><span style="flex: 1; background: #23252E"></span><span style="flex: 1; background: #E2B657"></span><span style="flex: 1; background: #C22A26"></span><span style="flex: 1; background: #7A3BC0"></span><span style="flex: 1; background: #A56A32"></span></div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 40px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 2 1 300px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: center; gap: 12px"><img src="../public/images/logo-abmci.png" alt="" style="width: 44px; height: 44px; border-radius: 10px"><span style="color: #F4EFE3; font-weight: 800; letter-spacing: .16em">ABMCI-MONDE</span></div>
+<p style="font-family: 'Instrument Serif', serif; font-size: 30px; line-height: 1.15; color: #F4EFE3; max-width: 360px">Une Église, plusieurs missions. Depuis 2003.</p>
+</div>
+<div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 15px">
+<span style="color: #F4EFE3; font-weight: 800; padding-bottom: 8px">Contact</span>
+<span>Cathédrale ABMCI, Riviera Palmeraie Saint-Viateur, près du collège La Pérouse, Abidjan</span>
+<a href="tel:+2250768221272" style="padding: 8px 0">+225 07 68 22 12 72</a>
+<a href="mailto:contact@abmci.com" style="padding: 8px 0">contact@abmci.com</a>
+</div>
+<div style="flex: 1 1 160px; display: flex; flex-direction: column; font-size: 15px">
+<span style="color: #F4EFE3; font-weight: 800; padding-bottom: 14px">Nous suivre</span>
+<a href="https://youtube.com/c/EGLISEABMCI" style="padding: 10px 0">YouTube</a>
+<a href="https://www.facebook.com/EgliseABMCI/" style="padding: 10px 0">Facebook</a>
+<a href="https://instagram.com/egliseabmci" style="padding: 10px 0">Instagram</a>
+</div>
+<div style="flex: 1 1 160px; display: flex; flex-direction: column; font-size: 15px">
+<span style="color: #F4EFE3; font-weight: 800; padding-bottom: 14px">Aller plus loin</span>
+<a href="https://abmci.com/qui-sommes-nous" style="padding: 10px 0">Notre vision</a>
+<a href="https://abmci.com/nos-ministeres" style="padding: 10px 0">Les Ministères d’Alliance</a>
+<a href="https://librairie.abmci.com" style="padding: 10px 0">Librairie d’Alliance</a>
+</div>
+</div>
+<p style="font-size: 13.5px; border-top: 1px solid #1E2029; padding-top: 24px">© 2027 ABMCI Côte d’Ivoire. Tous droits réservés.</p>
+</div>
+</footer>
+
+</div>
+</body>
+</html>

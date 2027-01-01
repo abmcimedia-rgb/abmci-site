@@ -1,0 +1,82 @@
+{
+  "annee": 2027,
+  "titre": "Sagesse divine",
+  "surtitre": "2027 · L’année de la",
+  "verset": "C’est par la sagesse qu’une maison s’élève, et par l’intelligence qu’elle s’affermit ; c’est par la science que les chambres se remplissent de tous les biens précieux et agréables.",
+  "reference": "Proverbes 24:3-4",
+  "versetColonnes": "La sagesse a bâti sa maison, elle a taillé ses sept colonnes.",
+  "referenceColonnes": "Proverbes 9:1",
+  "visuel": "/images/sagesse-2027.jpg",
+  "piliers": [
+    {
+      "cle": "Par la sagesse",
+      "valeur": "La maison s’élève"
+    },
+    {
+      "cle": "Par l’intelligence",
+      "valeur": "Elle s’affermit"
+    },
+    {
+      "cle": "Par la science",
+      "valeur": "Les chambres se remplissent"
+    }
+  ],
+  "colonnes": [
+    {
+      "numero": 1,
+      "nom": "bleue",
+      "sens": "La révélation et l’obéissance céleste.",
+      "reference": "Nombres 15:38-40",
+      "couleurHaut": "#3A66F0",
+      "couleurBas": "#142C86"
+    },
+    {
+      "numero": 2,
+      "nom": "verte",
+      "sens": "La croissance et la fécondité.",
+      "reference": "Psaume 1:3",
+      "couleurHaut": "#35C566",
+      "couleurBas": "#0F5A26"
+    },
+    {
+      "numero": 3,
+      "nom": "noire",
+      "sens": "La profondeur des mystères divins.",
+      "reference": "Exode 20:21",
+      "couleurHaut": "#3A3D4A",
+      "couleurBas": "#111217"
+    },
+    {
+      "numero": 4,
+      "nom": "dorée",
+      "sens": "La gloire et la valeur spirituelle.",
+      "reference": "Apocalypse 21:18",
+      "couleurHaut": "#FBE6A4",
+      "couleurBas": "#B98922"
+    },
+    {
+      "numero": 5,
+      "nom": "rouge",
+      "sens": "La rédemption et le sacrifice.",
+      "reference": "Éphésiens 1:7",
+      "couleurHaut": "#EE4B41",
+      "couleurBas": "#7E1512"
+    },
+    {
+      "numero": 6,
+      "nom": "violette",
+      "sens": "La royauté et la dignité.",
+      "reference": "Esther 8:15",
+      "couleurHaut": "#A566F2",
+      "couleurBas": "#4A1D86"
+    },
+    {
+      "numero": 7,
+      "nom": "bronze",
+      "sens": "La résistance et la stabilité.",
+      "reference": "Jérémie 1:18-19",
+      "couleurHaut": "#D79A55",
+      "couleurBas": "#6E431B"
+    }
+  ]
+}

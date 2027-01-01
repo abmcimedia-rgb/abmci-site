@@ -1,0 +1,9 @@
+node_modules
+.next
+.git
+*.zip
+abmci-proposition2
+*.tsbuildinfo
+.env*
+logo ABMCI monde Cite de grade.jpg
+PROMPT_CLAUDE_CODE*.md

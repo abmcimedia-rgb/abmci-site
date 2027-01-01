@@ -1,0 +1,110 @@
+[
+  {
+    "volume": 1,
+    "mois": "Janvier 2027",
+    "titre": "Le premier pour Dieu",
+    "theme": "Mois des prémices à Dieu",
+    "reference": "Proverbes 3:9",
+    "couverture": "/images/devotionnels/vol01.jpg",
+    "alt": "Couverture du dévotionnel de janvier 2027 : Le premier pour Dieu"
+  },
+  {
+    "volume": 2,
+    "mois": "Février 2027",
+    "titre": "Toujours joyeux",
+    "theme": "Mois de la réjouissance et de la gratitude",
+    "reference": "1 Thessaloniciens 5:16-18",
+    "couverture": "/images/devotionnels/vol02.jpg",
+    "alt": "Couverture du dévotionnel de février 2027 : Toujours joyeux"
+  },
+  {
+    "volume": 3,
+    "mois": "Mars 2027",
+    "titre": "Vous serez mes témoins",
+    "theme": "Mois du témoignage et de la grande commission",
+    "reference": "Actes 1:8",
+    "couverture": "/images/devotionnels/vol03.jpg",
+    "alt": "Couverture du dévotionnel de mars 2027 : Vous serez mes témoins"
+  },
+  {
+    "volume": 4,
+    "mois": "Avril 2027",
+    "titre": "Il est ressuscité",
+    "theme": "Mois de la célébration et de la résurrection",
+    "reference": "Marc 16:6",
+    "couverture": "/images/devotionnels/vol04.jpg",
+    "alt": "Couverture du dévotionnel de avril 2027 : Il est ressuscité"
+  },
+  {
+    "volume": 5,
+    "mois": "Mai 2027",
+    "titre": "Une grâce qui déborde",
+    "theme": "Mois des grâces abondantes",
+    "reference": "2 Corinthiens 4:15",
+    "couverture": "/images/devotionnels/vol05.jpg",
+    "alt": "Couverture du dévotionnel de mai 2027 : Une grâce qui déborde"
+  },
+  {
+    "volume": 6,
+    "mois": "Juin 2027",
+    "titre": "Que sa face t’éclaire",
+    "theme": "Mois des rencontres stratégiques",
+    "reference": "Nombres 6:24-26",
+    "couverture": "/images/devotionnels/vol06.jpg",
+    "alt": "Couverture du dévotionnel de juin 2027 : Que sa face t’éclaire"
+  },
+  {
+    "volume": 7,
+    "mois": "Juillet 2027",
+    "titre": "Venez à moi",
+    "theme": "Mois du repos de tous côtés",
+    "reference": "Matthieu 11:28-30",
+    "couverture": "/images/devotionnels/vol07.jpg",
+    "alt": "Couverture du dévotionnel de juillet 2027 : Venez à moi"
+  },
+  {
+    "volume": 8,
+    "mois": "Août 2027",
+    "titre": "La force pour acquérir",
+    "theme": "Mois des acquisitions matérielles et spirituelles",
+    "reference": "Deutéronome 8:17-18",
+    "couverture": "/images/devotionnels/vol08.jpg",
+    "alt": "Couverture du dévotionnel de août 2027 : La force pour acquérir"
+  },
+  {
+    "volume": 9,
+    "mois": "Septembre 2027",
+    "titre": "Qu’il est doux d’être unis",
+    "theme": "Mois de la famille et de l’unité",
+    "reference": "Psaume 133:1",
+    "couverture": "/images/devotionnels/vol09.jpg",
+    "alt": "Couverture du dévotionnel de septembre 2027 : Qu’il est doux d’être unis"
+  },
+  {
+    "volume": 10,
+    "mois": "Octobre 2027",
+    "titre": "Par le sang de l’Agneau",
+    "theme": "Mois de la domination totale sur le monde des ténèbres",
+    "reference": "Apocalypse 12:11",
+    "couverture": "/images/devotionnels/vol10.jpg",
+    "alt": "Couverture du dévotionnel de octobre 2027 : Par le sang de l’Agneau"
+  },
+  {
+    "volume": 11,
+    "mois": "Novembre 2027",
+    "titre": "Un sacrifice vivant",
+    "theme": "Mois de la consécration et du service à Dieu",
+    "reference": "Romains 12:1",
+    "couverture": "/images/devotionnels/vol11.jpg",
+    "alt": "Couverture du dévotionnel de novembre 2027 : Un sacrifice vivant"
+  },
+  {
+    "volume": 12,
+    "mois": "Décembre 2027",
+    "titre": "Discerner ce qui vient d’en haut",
+    "theme": "Mois de la spiritualité et du discernement",
+    "reference": "Colossiens 1:16",
+    "couverture": "/images/devotionnels/vol12.jpg",
+    "alt": "Couverture du dévotionnel de décembre 2027 : Discerner ce qui vient d’en haut"
+  }
+]

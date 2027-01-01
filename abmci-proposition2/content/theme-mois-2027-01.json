@@ -1,0 +1,39 @@
+{
+  "mois": "2027-01",
+  "libelle": "Janvier 2027",
+  "titre": "Mois des prémices à Dieu",
+  "verset": "Honore l’Éternel avec tes biens, et avec les prémices de tout ton revenu : alors tes greniers seront remplis d’abondance, et tes cuves regorgeront de moût.",
+  "reference": "Proverbes 3:9-10",
+  "introduction": "En janvier, nous donnons à Dieu la première place : le premier de notre temps, le premier de nos biens, le premier de notre cœur.",
+  "banniere": "/images/premices-banniere.jpg",
+  "illustration": "/images/premices-illustration.jpg",
+  "couleurFond": "#102A17",
+  "couleurAccent": "#E9C877",
+  "semaines": [
+    {
+      "numero": "I",
+      "jours": "Jours 1 à 7",
+      "titre": "Donner à Dieu la première place"
+    },
+    {
+      "numero": "II",
+      "jours": "Jours 8 à 14",
+      "titre": "Le premier de mon temps"
+    },
+    {
+      "numero": "III",
+      "jours": "Jours 15 à 21",
+      "titre": "Le premier de mes biens"
+    },
+    {
+      "numero": "IV",
+      "jours": "Jours 22 à 28",
+      "titre": "Le premier de mon cœur"
+    },
+    {
+      "numero": "V",
+      "jours": "Jours 29 à 31",
+      "titre": "Des greniers remplis"
+    }
+  ]
+}
