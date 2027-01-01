@@ -19,14 +19,14 @@ export function MotDuPasteur({ mot }: { mot: Site["motDuPasteur"] }) {
             <span className="text-[14.5px] text-pastoral-texte">{mot.fonction}</span>
           </div>
         </div>
-        <figure className="relative m-0 min-w-0 flex-[1_1_460px]">
+        <figure className="relative m-0 min-w-0 mx-auto flex-[0_1_440px]">
           <Image
             src={mot.photo}
             alt={mot.altPhoto}
-            width={1000}
-            height={600}
-            sizes="(min-width: 1000px) 560px, calc(100vw - 48px)"
-            className="block aspect-[5/3.2] w-full rounded-t-[28px] object-cover object-top"
+            width={1200}
+            height={1500}
+            sizes="(min-width: 488px) 440px, calc(100vw - 48px)"
+            className="block aspect-[4/5] w-full rounded-t-[28px] object-cover object-top"
           />
           <figcaption className="absolute inset-x-0 bottom-0 bg-[linear-gradient(180deg,rgb(13_22_52/0),#0D1634_72%)] px-6 pb-[22px] pt-[70px] text-center text-[13px] font-extrabold uppercase tracking-[.16em] text-or-clair">
             {mot.legendePhoto}

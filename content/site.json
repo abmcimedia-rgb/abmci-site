@@ -99,13 +99,14 @@
     }
   ],
   "motDuPasteur": {
-    "citation": "Le premier mois de l’année donne le ton à toute l’année.",
-    "texte": "Bonne et sainte année 2027, année de la Sagesse divine ! Cette année, Dieu veut faire de nous des bâtisseurs selon son cœur.",
+    "citation": "Bienvenue sur le site des Églises ABMCI.",
+    "texte": "Les Églises Alliance Biblique Missionnaire sont des Églises pentecôtistes à vocation missionnaire, issues du Ministère International Semence de Vie (International Seed of Life Ministries). Depuis août 2003, elles contribuent au bien-être des hommes et des femmes par l’Évangile de Jésus-Christ, enseigné avec vérité et dans le respect de la doctrine biblique.",
     "auteur": "Pasteur Alexandre Amazou",
     "fonction": "Président des Églises ABMCI-MONDE",
-    "photo": "/images/couple.jpg",
+    "photo": "/images/couple-pastoral.jpg",
     "legendePhoto": "Past. Alexandre et Past. Laurette Amazou · Principal ABMCI",
-    "altPhoto": "Le Pasteur Alexandre Amazou en smoking et la Pasteure Laurette Amazou en robe bleue, souriants"
+    "altPhoto": "Le Pasteur Alexandre Amazou en smoking et la Pasteure Laurette Amazou en robe bleue, souriants, bras dessus bras dessous",
+    "accent": "Églises ABMCI."
   },
   "application": {
     "nom": "Alliance Connect",
