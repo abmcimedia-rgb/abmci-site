@@ -82,6 +82,22 @@
     "librairie": "https://librairie.abmci.com",
     "googlePlay": null
   },
+  "sites": [
+    {
+      "surtitre": "La librairie",
+      "nom": "Librairie d’Alliance",
+      "description": "Les livres et les dévotionnels de l’église, à commander en ligne.",
+      "libelleLien": "Visiter la librairie",
+      "url": "https://librairie.abmci.com"
+    },
+    {
+      "surtitre": "Le site du pasteur",
+      "nom": "Pasteur Alexandre Amazou",
+      "description": "Sa biographie, ses enseignements et ses prédications.",
+      "libelleLien": "Visiter le site",
+      "url": "https://alexandreamazou.com"
+    }
+  ],
   "motDuPasteur": {
     "citation": "Le premier mois de l’année donne le ton à toute l’année.",
     "texte": "Bonne et sainte année 2027, année de la Sagesse divine ! Cette année, Dieu veut faire de nous des bâtisseurs selon son cœur.",

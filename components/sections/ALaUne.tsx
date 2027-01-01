@@ -1,7 +1,7 @@
 import { FUSEAU } from "@/lib/contenu/mois";
-import type { Predications } from "@/lib/youtube";
+import type { Predications as Donnees } from "@/lib/youtube";
 import { Surtitre } from "@/components/ui";
-import { LecteurVideo } from "./LecteurVideo";
+import { Predications } from "./Predications";
 
 function dateEnClair(iso: string): string {
   const date = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: FUSEAU }).format(
@@ -12,8 +12,8 @@ function dateEnClair(iso: string): string {
 }
 
 /** Dernière vidéo de la chaîne en grande carte, puis les trois précédentes. */
-export function ALaUne({ predications }: { predications: Predications }) {
-  const { aLaUne, precedentes, chaine } = predications;
+export function ALaUne({ predications }: { predications: Donnees }) {
+  const { aLaUne, chaine } = predications;
   const accroche = aLaUne.enDirect
     ? `En direct en ce moment sur la chaîne ${chaine}.`
     : aLaUne.publieLe
@@ -33,43 +33,7 @@ export function ALaUne({ predications }: { predications: Predications }) {
         <p className="max-w-[340px] leading-[1.65] text-secondaire">{accroche}</p>
       </div>
 
-      <div className="flex flex-col gap-4">
-        <LecteurVideo
-          videoId={aLaUne.videoId}
-          titre={aLaUne.titre}
-          miniature={aLaUne.miniature}
-          chaine={chaine}
-          duree={aLaUne.duree}
-          enDirect={aLaUne.enDirect}
-        />
-        <a
-          href={aLaUne.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex min-h-11 items-center self-end text-sm font-bold text-or-clair underline-offset-4 hover:underline"
-        >
-          Voir sur YouTube
-        </a>
-      </div>
-
-      {precedentes.length > 0 && (
-        <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-x-10">
-          {precedentes.map((video) => (
-            <a
-              key={video.url}
-              href={video.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex flex-col gap-1.5 border-t border-filet py-[22px]"
-            >
-              {video.duree && (
-                <span className="text-xs font-extrabold uppercase tracking-[.16em] text-secondaire">{video.duree}</span>
-              )}
-              <span className="font-serif text-[27px] leading-[1.15]">{video.titre}</span>
-            </a>
-          ))}
-        </div>
-      )}
+      <Predications predications={predications} />
     </section>
   );
 }

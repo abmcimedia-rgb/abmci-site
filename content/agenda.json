@@ -1,0 +1,13 @@
+{
+  "evenements": [
+    {
+      "titre": "Conférence d’Abidjan",
+      "debut": "2027-03-08",
+      "fin": "2027-03-14",
+      "lieu": null,
+      "description": null,
+      "lien": "https://ca.abmci.com",
+      "libelleLien": "Site de la conférence"
+    }
+  ]
+}

@@ -13,6 +13,13 @@ export function moisCourant(maintenant: Date = new Date()): string {
   return `${annee}-${mois}`;
 }
 
+/** Jour courant au format « AAAA-MM-JJ », à l'heure d'Abidjan. */
+export function jourCourant(maintenant: Date = new Date()): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: FUSEAU, year: "numeric", month: "2-digit", day: "2-digit" }).format(
+    maintenant,
+  );
+}
+
 /** Année courante à l'heure d'Abidjan. */
 export function anneeCourante(maintenant: Date = new Date()): number {
   return Number(moisCourant(maintenant).slice(0, 4));

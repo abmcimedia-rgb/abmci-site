@@ -8,7 +8,7 @@ import { couperAccent } from "@/lib/texte";
 const delai = (secondes: number) => ({ "--delai": `${secondes}s` }) as CSSProperties;
 
 /** Ouverture plein écran : visuel de l'année, menu, titre doré et deux boutons. */
-export function Ouverture({ site, theme }: { site: Site; theme: ThemeAnnee }) {
+export function Ouverture({ site, theme, avecAgenda }: { site: Site; theme: ThemeAnnee; avecAgenda: boolean }) {
   const titre = couperAccent(theme.titre);
   return (
     <section id="top" className="relative flex min-h-[900px] flex-col overflow-hidden">
@@ -25,7 +25,7 @@ export function Ouverture({ site, theme }: { site: Site; theme: ThemeAnnee }) {
         aria-hidden="true"
         className="absolute inset-0 bg-[radial-gradient(62%_46%_at_50%_58%,rgb(7_8_12/.8)_0%,rgb(7_8_12/0)_100%),linear-gradient(180deg,rgb(7_8_12/.92)_0%,rgb(7_8_12/.74)_34%,rgb(7_8_12/.8)_72%,#07080C_100%)]"
       />
-      <EnTete site={site} annee={theme.annee} />
+      <EnTete site={site} annee={theme.annee} avecAgenda={avecAgenda} />
       <div className="relative mx-auto flex w-full max-w-contenu flex-1 flex-col items-center justify-center gap-[26px] px-6 pb-14 pt-[72px] text-center">
         <p className="apparition text-[13px] font-extrabold uppercase tracking-[.32em] text-or-clair" style={delai(0)}>
           {theme.surtitre}

@@ -1,8 +1,9 @@
 import { promises as fs } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
-import { anneeCourante, choisirMois, moisCourant } from "./mois";
+import { anneeCourante, choisirMois, jourCourant, moisCourant } from "./mois";
 import {
+  AgendaSchema,
   CollectionSchema,
   DevotionnelSchema,
   PredicationsExempleSchema,
@@ -47,6 +48,13 @@ async function suffixesDisponibles(prefixe: string, motif: string): Promise<stri
 
 export const chargerSite = () => lire("site.json", SiteSchema);
 export const chargerPredicationsExemple = () => lire("predications-exemple.json", PredicationsExempleSchema);
+
+/** Événements à venir ou en cours, du plus proche au plus lointain. Les événements passés disparaissent seuls. */
+export async function chargerAgenda(maintenant = new Date()) {
+  const { evenements } = await lire("agenda.json", AgendaSchema);
+  const aujourdhui = jourCourant(maintenant);
+  return evenements.filter((e) => e.fin >= aujourdhui).sort((a, b) => a.debut.localeCompare(b.debut));
+}
 
 /** Thème de l'année en cours, sinon la dernière année publiée. */
 export async function chargerThemeAnnee(maintenant = new Date()) {

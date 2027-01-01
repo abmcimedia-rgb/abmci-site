@@ -81,3 +81,27 @@ npm run lint
 - Les contenus sont validés par les schémas de `lib/contenu/schemas.ts`.
 - Déploiement : `Dockerfile` (serveur autonome). Variables `SITE_URL` et `SITE_INDEXABLE`, voir `.env.example`. Le site n'est ouvert aux moteurs de recherche que si `SITE_INDEXABLE=true`.
 - `abmci-proposition2/` contient la maquette validée, à titre de référence.
+
+## Ajouter un événement à l'agenda
+
+Ouvrir `content/agenda.json` et ajouter un bloc dans `evenements` :
+
+```json
+{
+  "titre": "Conférence d’Abidjan",
+  "debut": "2027-03-08",
+  "fin": "2027-03-14",
+  "lieu": null,
+  "description": null,
+  "lien": "https://ca.abmci.com",
+  "libelleLien": "Site de la conférence"
+}
+```
+
+- Les dates s'écrivent AAAA-MM-JJ. Pour un événement d'un seul jour, mettre la même date dans `debut` et `fin`.
+- `lieu`, `description` et `lien` peuvent rester à `null` tant que l'information manque.
+- Un événement disparaît tout seul le lendemain de sa date de fin. Quand l'agenda est vide, la rubrique et l'entrée du menu disparaissent aussi.
+
+## Mettre en avant un autre site
+
+Les cartes « Aller plus loin » (librairie, site du pasteur) se règlent dans `content/site.json`, rubrique `sites`.

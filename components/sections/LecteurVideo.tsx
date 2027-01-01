@@ -10,6 +10,8 @@ type Props = {
   chaine: string;
   duree?: string;
   enDirect: boolean;
+  /** Démarre la lecture sans passer par la miniature (vidéo choisie dans la liste). */
+  lectureImmediate?: boolean;
 };
 
 /**
@@ -17,8 +19,8 @@ type Props = {
  * Le lecteur YouTube n'est chargé qu'à ce moment-là : la page reste rapide
  * et aucun traceur YouTube n'est déposé avant que le visiteur ne le demande.
  */
-export function LecteurVideo({ videoId, titre, miniature, chaine, duree, enDirect }: Props) {
-  const [lecture, setLecture] = useState(false);
+export function LecteurVideo({ videoId, titre, miniature, chaine, duree, enDirect, lectureImmediate = false }: Props) {
+  const [lecture, setLecture] = useState(lectureImmediate);
   const cadre = "relative aspect-video overflow-hidden rounded-[32px] border border-or-clair/30 bg-[#0B0C12]";
 
   if (lecture) {

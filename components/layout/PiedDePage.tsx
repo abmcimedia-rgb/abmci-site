@@ -28,7 +28,7 @@ export function PiedDePage({ site, annee }: { site: Site; annee: number }) {
         <div className="flex flex-wrap gap-12">
           <div className="flex flex-[2_1_300px] flex-col gap-4">
             <div className="flex items-center gap-3">
-              <Image src="/images/logo-abmci.png" alt="" width={44} height={44} className="rounded-[10px]" />
+              <Image src="/images/logo-abmci.png" alt="" width={44} height={44} />
               <span className="font-extrabold tracking-[.16em] text-clair">{site.nom}</span>
             </div>
             <p className="max-w-[360px] font-serif text-[30px] leading-[1.15] text-clair">{site.slogan}</p>
@@ -61,6 +61,7 @@ export function PiedDePage({ site, annee }: { site: Site; annee: number }) {
               { libelle: "Notre vision", href: site.liens.vision },
               { libelle: "Les Ministères d’Alliance", href: site.liens.ministeres },
               { libelle: "Librairie d’Alliance", href: site.liens.librairie },
+              ...site.sites.filter((s) => s.url !== site.liens.librairie).map((s) => ({ libelle: s.nom, href: s.url })),
             ]}
           />
         </div>

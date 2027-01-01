@@ -1,10 +1,12 @@
 import { PiedDePage } from "@/components/layout/PiedDePage";
+import { Agenda } from "@/components/sections/Agenda";
 import { ALaUne } from "@/components/sections/ALaUne";
 import { AllianceConnect } from "@/components/sections/AllianceConnect";
 import { BandeauDefilant } from "@/components/sections/BandeauDefilant";
 import { Collection } from "@/components/sections/Collection";
 import { Devotionnel } from "@/components/sections/Devotionnel";
 import { MotDuPasteur } from "@/components/sections/MotDuPasteur";
+import { NosSites } from "@/components/sections/NosSites";
 import { Ouverture } from "@/components/sections/Ouverture";
 import { RendezVous } from "@/components/sections/RendezVous";
 import { SeptColonnes } from "@/components/sections/SeptColonnes";
@@ -12,6 +14,7 @@ import { Soutenir } from "@/components/sections/Soutenir";
 import { ThemeDuMois } from "@/components/sections/ThemeDuMois";
 import {
   abreviationMois,
+  chargerAgenda,
   chargerCollection,
   chargerDevotionnel,
   chargerSite,
@@ -56,11 +59,12 @@ function donneesStructurees(site: Site, visuel: string) {
 }
 
 export default async function Accueil() {
-  const [site, themeAnnee, themeMois, devotionnel] = await Promise.all([
+  const [site, themeAnnee, themeMois, devotionnel, agenda] = await Promise.all([
     chargerSite(),
     chargerThemeAnnee(),
     chargerThemeMois(),
     chargerDevotionnel(),
+    chargerAgenda(),
   ]);
   const [collection, predications] = await Promise.all([
     chargerCollection(themeAnnee.annee),
@@ -75,17 +79,19 @@ export default async function Accueil() {
           __html: JSON.stringify(donneesStructurees(site, themeAnnee.visuel)).replace(/</g, "\\u003c"),
         }}
       />
-      <Ouverture site={site} theme={themeAnnee} />
+      <Ouverture site={site} theme={themeAnnee} avecAgenda={agenda.length > 0} />
       <main>
         <BandeauDefilant elements={site.bandeauDefilant} />
         <ALaUne predications={predications} />
         <RendezVous site={site} />
+        <Agenda evenements={agenda} />
         <MotDuPasteur mot={site.motDuPasteur} />
         <SeptColonnes theme={themeAnnee} />
         <ThemeDuMois theme={themeMois} />
         <Devotionnel devotionnel={devotionnel} abreviation={abreviationMois(devotionnel.mois)} />
         <Collection volumes={collection} nom={devotionnel.collection} volumeCourant={devotionnel.volume} />
         <AllianceConnect application={site.application} googlePlay={site.liens.googlePlay} />
+        <NosSites sites={site.sites} />
         <Soutenir don={site.don} lien={site.liens.don} />
       </main>
       <PiedDePage site={site} annee={themeAnnee.annee} />

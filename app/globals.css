@@ -32,8 +32,8 @@
 
   /* Largeur de contenu : 1240 px, marges latérales de 24 px. */
   --container-contenu: 1240px;
-  /* Sous 900 px, le menu se replie derrière un bouton. */
-  --breakpoint-menu: 900px;
+  /* Sous 1020 px, le menu se replie derrière un bouton. */
+  --breakpoint-menu: 1020px;
 
   --animate-zoom-lent: zoom-lent 30s ease-in-out infinite alternate;
   --animate-defilement: defilement 60s linear infinite;

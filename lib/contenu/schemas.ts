@@ -46,6 +46,10 @@ export const SiteSchema = z.object({
     librairie: lienFacultatif,
     googlePlay: lienFacultatif,
   }),
+  // Les autres sites de l'écosystème, mis en avant sur la page d'accueil.
+  sites: z
+    .array(z.object({ surtitre: z.string(), nom: z.string(), description: z.string(), libelleLien: z.string(), url: z.url() }))
+    .default([]),
   motDuPasteur: z.object({
     citation: z.string(),
     accent: z.string().optional(),
@@ -67,6 +71,23 @@ export const SiteSchema = z.object({
     altEcrans: z.array(z.string()).length(2),
   }),
   don: z.object({ verset: z.string(), reference: z.string() }),
+});
+
+export const AgendaSchema = z.object({
+  evenements: z.array(
+    z
+      .object({
+        titre: z.string(),
+        // Premier et dernier jour, au format AAAA-MM-JJ. Pour un seul jour, mettre la même date.
+        debut: dateIso,
+        fin: dateIso,
+        lieu: z.string().nullable(),
+        description: z.string().nullable(),
+        lien: lienFacultatif,
+        libelleLien: z.string().default("En savoir plus"),
+      })
+      .refine((e) => e.fin >= e.debut, "la date de fin précède la date de début"),
+  ),
 });
 
 export const ThemeAnneeSchema = z.object({
@@ -170,5 +191,6 @@ export type ThemeMois = z.infer<typeof ThemeMoisSchema>;
 export type Devotionnel = z.infer<typeof DevotionnelSchema>;
 export type Collection = z.infer<typeof CollectionSchema>;
 export type PredicationsExemple = z.infer<typeof PredicationsExempleSchema>;
+export type Evenement = z.infer<typeof AgendaSchema>["evenements"][number];
 export type Colonne = ThemeAnnee["colonnes"][number];
 export type JourDevotionnel = Devotionnel["extrait"][number];
