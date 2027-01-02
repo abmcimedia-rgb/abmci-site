@@ -1,0 +1,39 @@
+{
+  "mois": "2027-03",
+  "libelle": "Mars 2027",
+  "titre": "Mois du témoignage et de la grande commission",
+  "verset": "Mais vous recevrez une puissance, le Saint-Esprit survenant sur vous, et vous serez mes témoins à Jérusalem, dans toute la Judée, dans la Samarie, et jusqu’aux extrémités de la terre.",
+  "reference": "Actes 1:8",
+  "introduction": "Être témoin n’est pas une option réservée à quelques-uns. C’est l’identité de chaque disciple. Ce mois-ci, nous recevrons la puissance de l’Esprit, nous apprendrons à raconter ce que Dieu a fait pour nous, et nous irons vers ceux qui ne le connaissent pas encore.",
+  "citationCourte": "Vous serez mes témoins.",
+  "banniere": "/images/themes/2027-03-banniere.jpg",
+  "couleurFond": "#181C25",
+  "couleurAccent": "#E8DFC8",
+  "semaines": [
+    {
+      "numero": "I",
+      "jours": "Jours 1 à 7",
+      "titre": "La puissance pour témoigner"
+    },
+    {
+      "numero": "II",
+      "jours": "Jours 8 à 14",
+      "titre": "Ce que nous avons vu et entendu"
+    },
+    {
+      "numero": "III",
+      "jours": "Jours 15 à 21",
+      "titre": "Allez !"
+    },
+    {
+      "numero": "IV",
+      "jours": "Jours 22 à 28",
+      "titre": "Le témoignage de la croix"
+    },
+    {
+      "numero": "V",
+      "jours": "Jours 29 à 31",
+      "titre": "Jusqu'aux extrémités de la terre"
+    }
+  ]
+}

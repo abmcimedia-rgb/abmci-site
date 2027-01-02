@@ -1,0 +1,39 @@
+{
+  "mois": "2027-04",
+  "libelle": "Avril 2027",
+  "titre": "Mois de la célébration et de la résurrection",
+  "verset": "Il leur dit : Ne vous épouvantez pas ; vous cherchez Jésus de Nazareth, qui a été crucifié ; il est ressuscité, il n’est point ici ; voici le lieu où on l’avait mis.",
+  "reference": "Marc 16:6",
+  "introduction": "Ce mois-ci, nous marcherons avec les premiers témoins : les femmes au tombeau, Pierre et Jean, les disciples d’Emmaüs, Thomas, Pierre au bord du lac. Puis nous découvrirons ce que la résurrection produit en nous : une vie nouvelle, une espérance vivante, une puissance qui relève.",
+  "citationCourte": "Il est ressuscité, il n’est point ici.",
+  "banniere": "/images/themes/2027-04-banniere.jpg",
+  "couleurFond": "#2A0A0D",
+  "couleurAccent": "#E9C877",
+  "semaines": [
+    {
+      "numero": "I",
+      "jours": "Jours 1 à 7",
+      "titre": "Le tombeau est vide"
+    },
+    {
+      "numero": "II",
+      "jours": "Jours 8 à 14",
+      "titre": "Il est vivant, il se montre"
+    },
+    {
+      "numero": "III",
+      "jours": "Jours 15 à 21",
+      "titre": "La puissance de sa résurrection"
+    },
+    {
+      "numero": "IV",
+      "jours": "Jours 22 à 28",
+      "titre": "Célébrer le Vivant"
+    },
+    {
+      "numero": "V",
+      "jours": "Jours 29 à 30",
+      "titre": "L’espérance de la résurrection"
+    }
+  ]
+}

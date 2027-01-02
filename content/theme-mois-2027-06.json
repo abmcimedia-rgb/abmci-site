@@ -1,0 +1,39 @@
+{
+  "mois": "2027-06",
+  "libelle": "Juin 2027",
+  "titre": "Mois des rencontres stratégiques",
+  "verset": "Que l’Éternel te bénisse, et qu’il te garde ! Que l’Éternel fasse luire sa face sur toi, et qu’il t’accorde sa grâce ! Que l’Éternel tourne sa face vers toi, et qu’il te donne la paix !",
+  "reference": "Nombres 6:24-26",
+  "introduction": "Une vie bénie commence par une rencontre avec la face de Dieu. La faveur n’est pas un privilège réservé à quelques-uns ; elle accompagne ceux qui marchent avec sagesse et fidélité.",
+  "citationCourte": "Que l’Éternel fasse luire sa face sur toi.",
+  "banniere": "/images/themes/2027-06-banniere.jpg",
+  "couleurFond": "#301806",
+  "couleurAccent": "#F2A74B",
+  "semaines": [
+    {
+      "numero": "I",
+      "jours": "Jours 1 à 7",
+      "titre": "Rencontrer Dieu face à face"
+    },
+    {
+      "numero": "II",
+      "jours": "Jours 8 à 14",
+      "titre": "Des rencontres préparées par Dieu"
+    },
+    {
+      "numero": "III",
+      "jours": "Jours 15 à 21",
+      "titre": "La sagesse qui ouvre les portes"
+    },
+    {
+      "numero": "IV",
+      "jours": "Jours 22 à 28",
+      "titre": "Grâce devant Dieu et devant les hommes"
+    },
+    {
+      "numero": "V",
+      "jours": "Jours 29 à 30",
+      "titre": "Bénis pour bénir"
+    }
+  ]
+}

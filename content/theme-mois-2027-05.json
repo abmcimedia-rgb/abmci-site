@@ -1,0 +1,38 @@
+{
+  "mois": "2027-05",
+  "libelle": "Mai 2027",
+  "titre": "Mois des grâces abondantes",
+  "verset": "Car tout cela arrive à cause de vous, afin que la grâce en se multipliant, fasse abonder, à la gloire de Dieu, les actions de grâces d’un plus grand nombre.",
+  "reference": "2 Corinthiens 4:15",
+  "introduction": "La grâce de Dieu n’est pas avare. Elle ne se contente pas de suffire ; elle déborde. Elle nous a sauvés sans mérite, elle nous fortifie dans la faiblesse, elle nous comble pour que nous puissions à notre tour donner.",
+  "banniere": "/images/themes/2027-05-banniere.jpg",
+  "couleurFond": "#0A1226",
+  "couleurAccent": "#E9C877",
+  "semaines": [
+    {
+      "numero": "I",
+      "jours": "Jours 1 à 7",
+      "titre": "Sauvés par grâce"
+    },
+    {
+      "numero": "II",
+      "jours": "Jours 8 à 14",
+      "titre": "Dans l’attente de l’Esprit"
+    },
+    {
+      "numero": "III",
+      "jours": "Jours 15 à 21",
+      "titre": "Le fleuve de l’Esprit"
+    },
+    {
+      "numero": "IV",
+      "jours": "Jours 22 à 28",
+      "titre": "Une grâce qui déborde"
+    },
+    {
+      "numero": "V",
+      "jours": "Jours 29 à 31",
+      "titre": "Abonder en actions de grâces"
+    }
+  ]
+}
