@@ -8,7 +8,6 @@ type Lien = { href: string; libelle: string; ecran?: "large" | "mobile" };
  */
 export function liensMenu(avecAgenda = true, base = ""): Lien[] {
   return [
-    { href: `${base}#une`, libelle: "À la une" },
     { href: `${base}#programme`, libelle: "Programme" },
     // L'entrée disparaît quand aucun événement n'est à venir.
     ...(avecAgenda ? [{ href: `${base}#agenda`, libelle: "Agenda" }] : []),
