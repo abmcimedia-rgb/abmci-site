@@ -40,7 +40,6 @@ export const SiteSchema = z.object({
   }),
   liens: z.object({
     don: lienFacultatif,
-    nouveaux: lienFacultatif,
     vision: lienFacultatif,
     ministeres: lienFacultatif,
     librairie: lienFacultatif,
@@ -85,6 +84,8 @@ export const AgendaSchema = z.object({
         description: z.string().nullable(),
         lien: lienFacultatif,
         libelleLien: z.string().default("En savoir plus"),
+        // Affiche ou logo de l'événement, facultatif.
+        image: image.nullable().default(null),
       })
       .refine((e) => e.fin >= e.debut, "la date de fin précède la date de début"),
   ),

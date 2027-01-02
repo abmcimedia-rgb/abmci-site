@@ -110,3 +110,5 @@ Les cartes « Aller plus loin » (librairie, site du pasteur) se règlent dans `
 
 - **Back office** : `https://admin.abmci.com` (Directus 11). Le site y lit les réglages, l'agenda, le thème du mois et le dévotionnel **publiés** ; un champ vide ou une fiche absente laisse la valeur des fichiers de `content/`. La variable `DIRECTUS_URL` vide désactive cette lecture.
 - **Lecture du jour** : le bouton « Lire le passage » du dévotionnel affiche le texte de la référence indiquée dans le champ « lecture » (par exemple `Proverbes 3:1-10`, `Psaume 23`, `Genèse 1:1-2:3`). Le texte vient de `content/bible/lsg1910/` (Louis Segond 1910, domaine public). Si la référence n'est pas comprise, le bouton n'apparaît pas.
+- **Page « Je suis nouveau »** (`/nouveaux`) : le formulaire enregistre une fiche dans le back office, rubrique « Nouveaux ». Le public peut seulement créer une fiche ; seuls l'administrateur et le rôle Responsable les lisent.
+- **Vignette d'un événement** : dans le back office, ouvrir l'événement et déposer l'affiche ou le logo dans le champ « Image ».

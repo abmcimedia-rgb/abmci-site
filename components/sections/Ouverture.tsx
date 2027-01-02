@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { CSSProperties } from "react";
 import type { Site, ThemeAnnee } from "@/lib/contenu";
 import { EnTete } from "@/components/layout/EnTete";
@@ -25,7 +26,7 @@ export function Ouverture({ site, theme, avecAgenda }: { site: Site; theme: Them
         aria-hidden="true"
         className="absolute inset-0 bg-[radial-gradient(62%_46%_at_50%_58%,rgb(7_8_12/.8)_0%,rgb(7_8_12/0)_100%),linear-gradient(180deg,rgb(7_8_12/.92)_0%,rgb(7_8_12/.74)_34%,rgb(7_8_12/.8)_72%,#07080C_100%)]"
       />
-      <EnTete site={site} annee={theme.annee} avecAgenda={avecAgenda} />
+      <EnTete site={site} avecAgenda={avecAgenda} />
       <div className="relative mx-auto flex w-full max-w-contenu flex-1 flex-col items-center justify-center gap-[26px] px-6 pb-14 pt-[72px] text-center">
         <p className="apparition text-[13px] font-extrabold uppercase tracking-[.32em] text-or-clair" style={delai(0)}>
           {theme.surtitre}
@@ -56,14 +57,12 @@ export function Ouverture({ site, theme, avecAgenda }: { site: Site; theme: Them
             </svg>
             Voir la dernière prédication
           </a>
-          {site.liens.nouveaux && (
-            <a
-              href={site.liens.nouveaux}
-              className="rounded-full border-[1.5px] border-clair/55 bg-fond/35 px-[30px] py-4 text-[15px] font-bold"
-            >
-              Je suis nouveau
-            </a>
-          )}
+          <Link
+            href="/nouveaux"
+            className="rounded-full border-[1.5px] border-clair/55 bg-fond/35 px-[30px] py-4 text-[15px] font-bold"
+          >
+            Je suis nouveau
+          </Link>
         </div>
       </div>
       <Lisere epais />

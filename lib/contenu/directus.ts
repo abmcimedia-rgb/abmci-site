@@ -80,6 +80,7 @@ export async function evenementsDirectus(): Promise<Evenement[] | null> {
         lieu: texte(e.lieu) ?? null,
         description: texte(e.description) ?? null,
         lien: texte(e.lien) ?? null,
+        image: fichier(e.image) ?? null,
         ...renseignes({ libelleLien: texte(e.libelle_lien) }),
       },
       `événement « ${String(e.titre)} »`,
@@ -125,7 +126,6 @@ export async function appliquerReglages(site: Site): Promise<Site> {
       ...site.liens,
       ...renseignes({
         don: texte(r.lien_don),
-        nouveaux: texte(r.lien_nouveaux),
         vision: texte(r.lien_vision),
         ministeres: texte(r.lien_ministeres),
         librairie: texte(r.lien_librairie),
@@ -230,4 +230,24 @@ export async function devotionnelDirectus(mois: string, base?: Devotionnel): Pro
     },
     `dévotionnel du mois ${mois}`,
   );
+}
+
+/**
+ * Enregistre une fiche du formulaire « Je suis nouveau ». Le back office n'accepte que la création :
+ * ces fiches ne sont lisibles que par l'équipe connectée.
+ */
+export async function enregistrerNouveau(fiche: Record<string, string | null>): Promise<boolean> {
+  if (!BASE) return false;
+  try {
+    const reponse = await fetch(`${BASE}/items/nouveaux`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(fiche),
+      cache: "no-store",
+      signal: AbortSignal.timeout(8000),
+    });
+    return reponse.ok;
+  } catch {
+    return false;
+  }
 }

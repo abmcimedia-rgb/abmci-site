@@ -1,14 +1,16 @@
-/** Ancres du menu principal, dans l'ordre de la page. */
-export function liensMenu(annee: number, avecAgenda = true) {
+/**
+ * Ancres du menu principal, dans l'ordre de la page d'accueil.
+ * `base` vaut « / » sur les autres pages, pour que les liens ramènent à l'accueil.
+ */
+export function liensMenu(avecAgenda = true, base = "") {
   return [
-    { href: "#une", libelle: "À la une" },
-    { href: "#programme", libelle: "Programme" },
+    { href: `${base}#une`, libelle: "À la une" },
+    { href: `${base}#programme`, libelle: "Programme" },
     // L'entrée disparaît quand aucun événement n'est à venir.
-    ...(avecAgenda ? [{ href: "#agenda", libelle: "Agenda" }] : []),
-    { href: "#colonnes", libelle: `Thème ${annee}` },
-    { href: "#mois", libelle: "Thème du mois" },
-    { href: "#devotionnel", libelle: "Dévotionnel" },
-    { href: "#app", libelle: "Alliance Connect" },
-    { href: "#contact", libelle: "Contact" },
+    ...(avecAgenda ? [{ href: `${base}#agenda`, libelle: "Agenda" }] : []),
+    { href: `${base}#mois`, libelle: "Thème du mois" },
+    { href: `${base}#devotionnel`, libelle: "Dévotionnel" },
+    { href: `${base}#app`, libelle: "Alliance Connect" },
+    { href: `${base}#contact`, libelle: "Contact" },
   ];
 }

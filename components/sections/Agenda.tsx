@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Evenement } from "@/lib/contenu";
 import { Surtitre } from "@/components/ui";
 
@@ -16,6 +17,13 @@ function periode({ debut, fin }: Evenement): string {
   return `Du ${jour(debut, complet)} au ${jour(fin, complet)}`;
 }
 
+/**
+ * Une image déposée dans le back office est réduite par le back office lui-même (352 px, WebP) :
+ * le site n'a pas à la retraiter. Une image locale passe par l'optimisation habituelle.
+ */
+const distante = (src: string) => src.startsWith("https://");
+const vignette = (src: string) => (distante(src) ? `${src}?width=352&fit=inside&format=webp&quality=82` : src);
+
 /** Les événements à venir. La rubrique disparaît quand l'agenda est vide. */
 export function Agenda({ evenements }: { evenements: Evenement[] }) {
   if (evenements.length === 0) return null;
@@ -31,9 +39,22 @@ export function Agenda({ evenements }: { evenements: Evenement[] }) {
         {evenements.map((evenement) => (
           <div
             key={`${evenement.debut}-${evenement.titre}`}
-            className="flex flex-wrap items-baseline gap-x-8 gap-y-2 border-t border-filet py-[26px]"
+            className={`flex flex-wrap gap-x-8 gap-y-3 border-t border-filet py-[26px] ${evenement.image ? "items-center" : "items-baseline"}`}
           >
-            <span className="flex-[0_1_300px] text-[13px] font-extrabold uppercase tracking-[.16em] text-secondaire">
+            {evenement.image && (
+              <span className="flex h-[104px] w-[176px] shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-filet bg-[#12131A] p-2.5">
+                <Image
+                  src={vignette(evenement.image)}
+                  unoptimized={distante(evenement.image)}
+                  alt={`Visuel de l’événement « ${evenement.titre} »`}
+                  width={352}
+                  height={208}
+                  sizes="176px"
+                  className="size-full object-contain"
+                />
+              </span>
+            )}
+            <span className="flex-[0_1_260px] text-[13px] font-extrabold uppercase tracking-[.16em] text-secondaire">
               {periode(evenement)}
             </span>
             <span className="flex flex-[1_1_300px] flex-col gap-2">
