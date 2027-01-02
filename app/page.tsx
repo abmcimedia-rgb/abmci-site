@@ -12,6 +12,7 @@ import { RendezVous } from "@/components/sections/RendezVous";
 import { SeptColonnes } from "@/components/sections/SeptColonnes";
 import { Soutenir } from "@/components/sections/Soutenir";
 import { ThemeDuMois } from "@/components/sections/ThemeDuMois";
+import { chargerPassage } from "@/lib/bible";
 import {
   abreviationMois,
   chargerAgenda,
@@ -66,9 +67,10 @@ export default async function Accueil() {
     chargerDevotionnel(),
     chargerAgenda(),
   ]);
-  const [collection, predications] = await Promise.all([
+  const [collection, predications, lectures] = await Promise.all([
     chargerCollection(themeAnnee.annee),
     chargerPredications(site.youtube),
+    Promise.all(devotionnel.extrait.map((jour) => chargerPassage(jour.lecture))),
   ]);
 
   return (
@@ -88,7 +90,7 @@ export default async function Accueil() {
         <MotDuPasteur mot={site.motDuPasteur} />
         <SeptColonnes theme={themeAnnee} />
         <ThemeDuMois theme={themeMois} />
-        <Devotionnel devotionnel={devotionnel} abreviation={abreviationMois(devotionnel.mois)} />
+        <Devotionnel devotionnel={devotionnel} abreviation={abreviationMois(devotionnel.mois)} lectures={lectures} />
         <Collection volumes={collection} nom={devotionnel.collection} volumeCourant={devotionnel.volume} />
         <AllianceConnect application={site.application} googlePlay={site.liens.googlePlay} />
         <NosSites sites={site.sites} />

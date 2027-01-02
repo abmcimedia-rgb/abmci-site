@@ -105,3 +105,8 @@ Ouvrir `content/agenda.json` et ajouter un bloc dans `evenements` :
 ## Mettre en avant un autre site
 
 Les cartes « Aller plus loin » (librairie, site du pasteur) se règlent dans `content/site.json`, rubrique `sites`.
+
+## Back office et lecture biblique
+
+- **Back office** : `https://admin.abmci.com` (Directus 11). Le site y lit les réglages, l'agenda, le thème du mois et le dévotionnel **publiés** ; un champ vide ou une fiche absente laisse la valeur des fichiers de `content/`. La variable `DIRECTUS_URL` vide désactive cette lecture.
+- **Lecture du jour** : le bouton « Lire le passage » du dévotionnel affiche le texte de la référence indiquée dans le champ « lecture » (par exemple `Proverbes 3:1-10`, `Psaume 23`, `Genèse 1:1-2:3`). Le texte vient de `content/bible/lsg1910/` (Louis Segond 1910, domaine public). Si la référence n'est pas comprise, le bouton n'apparaît pas.

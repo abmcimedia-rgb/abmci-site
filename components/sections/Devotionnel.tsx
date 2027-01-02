@@ -2,14 +2,26 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import type { Passage } from "@/lib/bible";
 import type { Devotionnel as DonneesDevotionnel } from "@/lib/contenu";
+import { LecteurBiblique } from "./LecteurBiblique";
 import { BoutonOr, Surtitre, TexteAccent } from "@/components/ui";
 
 /** Extrait gratuit du dévotionnel : sélecteur de jours en pages de calendrier et carte « livre ouvert ». */
-export function Devotionnel({ devotionnel, abreviation }: { devotionnel: DonneesDevotionnel; abreviation: string }) {
+export function Devotionnel({
+  devotionnel,
+  abreviation,
+  lectures,
+}: {
+  devotionnel: DonneesDevotionnel;
+  abreviation: string;
+  /** Texte de la lecture de chaque jour, dans l'ordre de l'extrait ; `null` si la référence n'a pas été comprise. */
+  lectures: (Passage | null)[];
+}) {
   const [choisi, setChoisi] = useState(0);
   const jour = devotionnel.extrait[choisi] ?? devotionnel.extrait[0];
   if (!jour) return null;
+  const lecture = lectures[devotionnel.extrait.indexOf(jour)] ?? null;
 
   return (
     <section id="devotionnel" className="mx-auto flex max-w-contenu flex-col gap-11 px-6 pb-[72px] pt-[120px]">
@@ -70,11 +82,13 @@ export function Devotionnel({ devotionnel, abreviation }: { devotionnel: Donnees
               height={128}
               className="h-auto w-[84px] -rotate-[4deg] rounded shadow-[0_12px_28px_rgb(26_23_18/.3)]"
             />
-            <span className="text-sm leading-[1.55] text-[#4A4333]">
-              Collection {devotionnel.collection}, volume {devotionnel.volume}
-              <br />
+            <div className="flex flex-col items-start text-sm leading-[1.55] text-[#4A4333]">
+              <span>
+                Collection {devotionnel.collection}, volume {devotionnel.volume}
+              </span>
               <strong>Lecture du jour : {jour.lecture}</strong>
-            </span>
+              {lecture && <LecteurBiblique key={lecture.reference} passage={lecture} />}
+            </div>
           </div>
         </div>
         <div className="flex min-w-0 flex-[1.25_1_420px] flex-col gap-[18px] p-[clamp(28px,4.4vw,60px)]">
