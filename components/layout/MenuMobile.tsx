@@ -5,7 +5,7 @@ import { createPortal } from "react-dom";
 
 type Lien = { href: string; libelle: string };
 
-/** Sous 1020 px : un bouton ouvre le menu dans un panneau plein écran. */
+/** Sous 1100 px : un bouton ouvre le menu dans un panneau plein écran. */
 export function MenuMobile({ liens }: { liens: readonly Lien[] }) {
   const [ouvert, setOuvert] = useState(false);
   const bouton = useRef<HTMLButtonElement>(null);

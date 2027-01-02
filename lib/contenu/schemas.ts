@@ -40,8 +40,6 @@ export const SiteSchema = z.object({
   }),
   liens: z.object({
     don: lienFacultatif,
-    vision: lienFacultatif,
-    ministeres: lienFacultatif,
     librairie: lienFacultatif,
     googlePlay: lienFacultatif,
   }),

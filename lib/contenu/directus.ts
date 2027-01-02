@@ -126,8 +126,6 @@ export async function appliquerReglages(site: Site): Promise<Site> {
       ...site.liens,
       ...renseignes({
         don: texte(r.lien_don),
-        vision: texte(r.lien_vision),
-        ministeres: texte(r.lien_ministeres),
         librairie: texte(r.lien_librairie),
         googlePlay: texte(r.lien_google_play),
       }),

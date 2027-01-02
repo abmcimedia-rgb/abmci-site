@@ -17,8 +17,8 @@ export function EnTete({ site, avecAgenda, base = "" }: { site: Site; avecAgenda
             {site.nom}
           </span>
         </a>
-        <nav aria-label="Navigation principale" className="hidden gap-x-4 whitespace-nowrap text-[11.5px] font-bold uppercase tracking-[.14em] text-[#E4DECD] menu:flex min-[1280px]:gap-x-7 min-[1280px]:text-xs">
-          {liens.map((lien) => (
+        <nav aria-label="Navigation principale" className="hidden gap-x-4 whitespace-nowrap text-[11.5px] font-bold uppercase tracking-[.14em] text-[#E4DECD] menu:flex min-[1280px]:gap-x-5 min-[1280px]:text-xs min-[1280px]:tracking-[.1em]">
+          {liens.filter((lien) => lien.ecran !== "mobile").map((lien) => (
             <a key={lien.href} href={lien.href} className="py-3 hover:text-or-clair">
               {lien.libelle}
             </a>
@@ -30,7 +30,7 @@ export function EnTete({ site, avecAgenda, base = "" }: { site: Site; avecAgenda
               Faire un don
             </BoutonOr>
           )}
-          <MenuMobile liens={liens} />
+          <MenuMobile liens={liens.filter((lien) => lien.ecran !== "large")} />
         </div>
       </div>
     </header>

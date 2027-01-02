@@ -5,7 +5,7 @@ import { useState } from "react";
 import type { Passage } from "@/lib/bible";
 import type { Devotionnel as DonneesDevotionnel } from "@/lib/contenu";
 import { LecteurBiblique } from "./LecteurBiblique";
-import { BoutonOr, Surtitre, TexteAccent } from "@/components/ui";
+import { Surtitre, TexteAccent } from "@/components/ui";
 
 /** Extrait gratuit du dévotionnel : sélecteur de jours en pages de calendrier et carte « livre ouvert ». */
 export function Devotionnel({
@@ -110,14 +110,19 @@ export function Devotionnel({
         </div>
       </article>
 
-      <div className="flex flex-wrap items-center gap-x-6 gap-y-3.5">
-        {devotionnel.lienAchat && (
-          <BoutonOr href={devotionnel.lienAchat} className="px-[30px] py-[17px] text-[15px]">
-            Obtenir le dévotionnel · {devotionnel.prixPoche}
-          </BoutonOr>
-        )}
-        {devotionnel.mentionAchat && <span className="text-[14.5px] text-secondaire">{devotionnel.mentionAchat}</span>}
-      </div>
+      {devotionnel.mentionAchat && (
+        <p className="text-[14.5px] leading-[1.6] text-secondaire">
+          {devotionnel.mentionAchat}
+          {devotionnel.lienAchat && (
+            <>
+              {" "}
+              <a href={devotionnel.lienAchat} className="font-bold text-or-clair underline-offset-4 hover:underline">
+                Visiter la librairie
+              </a>
+            </>
+          )}
+        </p>
+      )}
     </section>
   );
 }

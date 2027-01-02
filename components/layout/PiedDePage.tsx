@@ -58,8 +58,9 @@ export function PiedDePage({ site, annee }: { site: Site; annee: number }) {
           <Colonne
             titre="Aller plus loin"
             liens={[
-              { libelle: "Notre vision", href: site.liens.vision },
-              { libelle: "Les Ministères d’Alliance", href: site.liens.ministeres },
+              { libelle: "Notre vision", href: "/vision" },
+              { libelle: "Les Ministères d’Alliance", href: "/ministeres" },
+              { libelle: "Traités d’évangélisation", href: "/traites" },
               { libelle: "Librairie d’Alliance", href: site.liens.librairie },
               ...site.sites.filter((s) => s.url !== site.liens.librairie).map((s) => ({ libelle: s.nom, href: s.url })),
             ]}
