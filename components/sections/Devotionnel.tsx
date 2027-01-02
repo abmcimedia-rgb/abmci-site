@@ -1,24 +1,36 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import type { Passage } from "@/lib/bible";
 import type { Devotionnel as DonneesDevotionnel } from "@/lib/contenu";
+import { jourCourant } from "@/lib/contenu/mois";
 import { LecteurBiblique } from "./LecteurBiblique";
 import { Surtitre, TexteAccent } from "@/components/ui";
+
+/** La date ne change pas pendant la visite : rien à écouter. */
+const sansAbonnement = () => () => {};
 
 /** Extrait gratuit du dévotionnel : sélecteur de jours en pages de calendrier et carte « livre ouvert ». */
 export function Devotionnel({
   devotionnel,
   abreviation,
   lectures,
+  aujourdhui,
 }: {
   devotionnel: DonneesDevotionnel;
   abreviation: string;
   /** Texte de la lecture de chaque jour, dans l'ordre de l'extrait ; `null` si la référence n'a pas été comprise. */
   lectures: (Passage | null)[];
+  /** Date du jour (« AAAA-MM-JJ », heure d'Abidjan) au moment où la page a été produite. */
+  aujourdhui: string;
 }) {
-  const [choisi, setChoisi] = useState(0);
+  // Le jour ouvert par défaut est celui de la date du jour, s'il fait partie de l'extrait ; sinon le premier.
+  // La page est mise en cache : la date est donc relue dans le navigateur, celle du serveur ne sert qu'au premier rendu.
+  const dateDuJour = useSyncExternalStore(sansAbonnement, () => jourCourant(), () => aujourdhui);
+  const indexDuJour = Math.max(0, devotionnel.extrait.findIndex((j) => j.date === dateDuJour));
+  const [choixManuel, setChoisi] = useState<number | null>(null);
+  const choisi = choixManuel ?? indexDuJour;
   const jour = devotionnel.extrait[choisi] ?? devotionnel.extrait[0];
   if (!jour) return null;
   const lecture = lectures[devotionnel.extrait.indexOf(jour)] ?? null;

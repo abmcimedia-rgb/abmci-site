@@ -91,4 +91,4 @@ export async function chargerDevotionnel(maintenant = new Date()) {
 }
 
 export * from "./schemas";
-export { abreviationMois, moisCourant } from "./mois";
+export { abreviationMois, jourCourant, moisCourant } from "./mois";

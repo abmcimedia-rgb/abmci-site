@@ -21,6 +21,7 @@ import {
   chargerSite,
   chargerThemeAnnee,
   chargerThemeMois,
+  jourCourant,
   type Site,
 } from "@/lib/contenu";
 import { urlDuSite } from "@/lib/site";
@@ -90,7 +91,7 @@ export default async function Accueil() {
         <MotDuPasteur mot={site.motDuPasteur} />
         <SeptColonnes theme={themeAnnee} />
         <ThemeDuMois theme={themeMois} />
-        <Devotionnel devotionnel={devotionnel} abreviation={abreviationMois(devotionnel.mois)} lectures={lectures} />
+        <Devotionnel devotionnel={devotionnel} abreviation={abreviationMois(devotionnel.mois)} lectures={lectures} aujourdhui={jourCourant()} />
         <Collection volumes={collection} nom={devotionnel.collection} volumeCourant={devotionnel.volume} />
         <AllianceConnect application={site.application} googlePlay={site.liens.googlePlay} />
         <NosSites sites={site.sites} />

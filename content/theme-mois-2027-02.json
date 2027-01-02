@@ -1,0 +1,34 @@
+{
+  "mois": "2027-02",
+  "libelle": "Février 2027",
+  "titre": "Mois de la réjouissance et de la gratitude",
+  "verset": "Soyez toujours joyeux. Priez sans cesse. Rendez grâces en toutes choses, car c’est à votre égard la volonté de Dieu en Jésus-Christ.",
+  "reference": "1 Thessaloniciens 5:16-18",
+  "introduction": "Février est le mois de la réjouissance et de la gratitude. C’est aussi le mois où notre église entre dans ses vingt et un jours de jeûne et de prière, « Hupopiazo », du 8 au 28 février, sur le thème : le pouvoir d’accomplir.",
+  "citationCourte": "Rendez grâces en toutes choses.",
+  "banniere": "/images/themes/2027-02-banniere.jpg",
+  "couleurFond": "#2E2208",
+  "couleurAccent": "#F2CF63",
+  "semaines": [
+    {
+      "numero": "I",
+      "jours": "Jours 1 à 7",
+      "titre": "Soyez toujours joyeux"
+    },
+    {
+      "numero": "II",
+      "jours": "Jours 8 à 14",
+      "titre": "Priez sans cesse"
+    },
+    {
+      "numero": "III",
+      "jours": "Jours 15 à 21",
+      "titre": "Rendez grâces"
+    },
+    {
+      "numero": "IV",
+      "jours": "Jours 22 à 28",
+      "titre": "Le pouvoir d'accomplir"
+    }
+  ]
+}
